@@ -1,6 +1,6 @@
 ## 1. Working Team
 | name  | GitHub | Role |
-||||
+|-----|-----|-----|
 
 ## 3. Requirements Prioritisation (MoSCoW)
 
