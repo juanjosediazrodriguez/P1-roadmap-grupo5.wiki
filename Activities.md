@@ -2,6 +2,10 @@
 | name  | GitHub | Role |
 |-----|-----|-----|
 
+## 2. Product Vision Board
+<img width="628" height="569" alt="image" src="https://github.com/user-attachments/assets/b8f62a53-e980-4519-996c-586f6071a262" />
+
+
 ## 3. Requirements Prioritisation (MoSCoW)
 
 | ID  | Functional requirement | Priority |
