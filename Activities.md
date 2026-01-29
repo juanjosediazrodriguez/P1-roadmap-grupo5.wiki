@@ -20,8 +20,8 @@
 | RF8 | Login de la aplicacion  | Must      |
 | RF9 | Mostrar los creditos de las materias| Must      |
 | RF10 | Mostrar creditos totales por semestre | Must      |
-| RF11 | Sugerir lineas de enfasis segun gustos del estudiante | Should      |
-| RF12 | Ingresar gustos del estudiante | Should      |
+| RF11 | Sugerir lineas de enfasis segun gustos del estudiante | Must      |
+| RF12 | Ingresar gustos del estudiante | Must      |
 | RF13 | Ingresar semestre actual del estudiante | Should      |
 | RF14 | Exportar pensum de la carrera | Could      |
 | RF15 | Validar que la secuencia de materias cumpla los requisitos | Must |
@@ -33,8 +33,8 @@
 | RF21 | Mostrar novedades sobre la carrera | Could      |
 | RF22 | Editar preferencias sobre la carrera | Should      |
 | RF23 | Eliminar preferencias sobre la carrera | Should      |
-| RF24 | Editar gustos del estudiante | Should      |
-| RF25 | Eliminar gustos del estudiante | Should      |
+| RF24 | Editar gustos del estudiante | Must      |
+| RF25 | Eliminar gustos del estudiante | Must      |
 | RF26 | Editar semestre actual del estudiante | Should      |
 | RF27 | Mostrar opciones de intercambio| Could      |
 
