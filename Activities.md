@@ -1,7 +1,7 @@
 ## 1. Working Team
 | name  | GitHub | Role |
 |-----|-----|-----|
-
+||@jjdiazr||
 ## 2. Product Vision Board
 <img width="628" height="569" alt="image" src="https://github.com/user-attachments/assets/b8f62a53-e980-4519-996c-586f6071a262" />
 
