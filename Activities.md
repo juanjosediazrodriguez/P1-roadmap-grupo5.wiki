@@ -1,13 +1,13 @@
 | ID  | Functional requirement | Priority |
 |-----|--------------------------|-----------|
 | RF1 | Consultar especializaciones, trayectorias y lineas de enfasis | Must |
-| RF2 | Mostrar pre - co requisitos de las materias| Should      |
+| RF2 | Mostrar pre - co requisitos de las materias| Must  |
 | RF3 | Listar las materias sugeridas | Should      |
 | RF4 | Mostrar semileros | Could      |
 | RF5 | Filtrar informacion general  | Must      |
 | RF6 | Generar roadmap de materias por semestre| Must      |
 | RF7 | Seleccionar preferencias sobre la carrera| Must      |
-| RF8 | Login de la aplicacion  | Should      |
+| RF8 | Login de la aplicacion  | Must      |
 | RF9 | Mostrar los creditos de las materias| Must      |
 | RF10 | Mostrar creditos totales por semestre | Must      |
 | RF11 | Sugerir lineas de enfasis segun gustos del estudiante | Should      |
