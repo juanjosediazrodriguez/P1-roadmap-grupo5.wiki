@@ -47,13 +47,13 @@
 | RF3 | Listar las materias sugeridas | Should      |
 | RF4 | Mostrar semileros | Could      |
 | RF5 | Filtrar informacion general  | Must      |
-| RF6 | Generar roadmap de materias por semestre| Must      |
+| RF6 | Si el usuario selecciona una preferencia sobre la carrera entonces el sistema debe mostrar el roadmap completo sobre esa preferencia en estilo de linea de tiempo | Must      |
 | RF7 | Seleccionar preferencias sobre la carrera| Must      |
 | RF8 | Login de la aplicacion  | Must      |
 | RF9 | Mostrar los creditos de las materias| Must      |
-| RF10 | Si el usuario selecciona una preferencia sobre la carrera entonces el sistema debe mostrar el roadmap completo sobre esa preferencia en estilo de linea de tiempo | Must      |
-| RF11 | Sugerir lineas de enfasis segun gustos del estudiante | Should      |
-| RF12 | Ingresar gustos del estudiante | Should      |
+| RF10 | Mostrar creditos totales por semestre | Must      |
+| RF11 | Sugerir lineas de enfasis segun gustos del estudiante | Must      |
+| RF12 | Ingresar gustos del estudiante | Must      |
 | RF13 | Ingresar semestre actual del estudiante | Should      |
 | RF14 | Exportar pensum de la carrera | Could      |
 | RF15 | Validar que la secuencia de materias cumpla los requisitos | Must |
@@ -65,8 +65,7 @@
 | RF21 | Mostrar novedades sobre la carrera | Could      |
 | RF22 | Editar preferencias sobre la carrera | Should      |
 | RF23 | Eliminar preferencias sobre la carrera | Should      |
-| RF24 | Editar gustos del estudiante | Should      |
-| RF25 | Eliminar gustos del estudiante | Should      |
+| RF24 | Editar gustos del estudiante | Must      |
+| RF25 | Eliminar gustos del estudiante | Must      |
 | RF26 | Editar semestre actual del estudiante | Should      |
 | RF27 | Mostrar opciones de intercambio| Could      |
-
