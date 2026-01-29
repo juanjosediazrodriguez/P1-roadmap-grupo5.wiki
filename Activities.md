@@ -1,4 +1,4 @@
-*3 Requirements Prioritisation (MoSCoW)*
+## 3. Requirements Prioritisation (MoSCoW)
 
 | ID  | Functional requirement | Priority |
 |-----|--------------------------|-----------|
