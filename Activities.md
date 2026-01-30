@@ -8,35 +8,36 @@
 
 ## 3. Requirements Prioritisation (MoSCoW)
 
-| ID  | Functional requirement | Priority |
-|-----|--------------------------|-----------|
-| RF1 | Consultar especializaciones, trayectorias y lineas de enfasis | Must |
-| RF2 | Mostrar pre - co requisitos de las materias| Must  |
-| RF3 | Listar las materias sugeridas | Should      |
-| RF4 | Mostrar semileros | Could      |
-| RF5 | Filtrar informacion general  | Must      |
-| RF6 | Generar roadmap de materias por semestre| Must      |
-| RF7 | Seleccionar preferencias sobre la carrera| Must      |
-| RF8 | Login de la aplicacion  | Must      |
-| RF9 | Mostrar los creditos de las materias| Must      |
-| RF10 | Mostrar creditos totales por semestre | Must      |
-| RF11 | Sugerir lineas de enfasis segun gustos del estudiante | Must      |
-| RF12 | Ingresar gustos del estudiante | Must      |
-| RF13 | Ingresar semestre actual del estudiante | Should      |
-| RF14 | Exportar pensum de la carrera | Could      |
-| RF15 | Validar que la secuencia de materias cumpla los requisitos | Must |
-| RF16 | Mostrar requisito de idioma según cada materia | Could      |
-| RF17 | Mostrar descripción de la materia  | Must      |
-| RF18 | Mostrar recomendacion de tecnologias | Should      |
-| RF19 | Recomendar emresas segun preferencias de la carrera | Could      |
-| RF20 | Mostrar valor de las especializaciones | Could       |
-| RF21 | Mostrar novedades sobre la carrera | Could      |
-| RF22 | Editar preferencias sobre la carrera | Should      |
-| RF23 | Eliminar preferencias sobre la carrera | Should      |
-| RF24 | Editar gustos del estudiante | Must      |
-| RF25 | Eliminar gustos del estudiante | Must      |
-| RF26 | Editar semestre actual del estudiante | Should      |
-| RF27 | Mostrar opciones de intercambio| Could      |
+| ID   | Functional Requirement | Priority |
+|------|------------------------|----------|
+| RF1  | View specializations, career paths, and focus areas | Must |
+| RF2  | Display course prerequisites and corequisites | Must |
+| RF3  | List suggested courses | Should |
+| RF4  | Display research groups (seedbeds) | Could |
+| RF5  | Filter general information | Must |
+| RF6  | Generate a course roadmap by semester | Must |
+| RF7  | Select career preferences | Must |
+| RF8  | Application login | Must |
+| RF9  | Display course credits | Must |
+| RF10 | Display total credits per semester | Must |
+| RF11 | Suggest focus areas based on student preferences | Must |
+| RF12 | Enter student preferences | Must |
+| RF13 | Enter the student’s current semester | Should |
+| RF14 | Export the degree curriculum (study plan) | Could |
+| RF15 | Validate that the course sequence meets the requirements | Must |
+| RF16 | Display language requirement for each course | Could |
+| RF17 | Display course description | Must |
+| RF18 | Show technology recommendations | Should |
+| RF19 | Recommend companies based on career preferences | Could |
+| RF20 | Display specialization costs | Could |
+| RF21 | Display career news and updates | Could |
+| RF22 | Edit career preferences | Should |
+| RF23 | Delete career preferences | Should |
+| RF24 | Edit student interests | Must |
+| RF25 | Delete student interests | Must |
+| RF26 | Edit the student’s current semester | Should |
+| RF27 | Display exchange program options | Could |
+
 
 ## 4. Requirements Specification (Using template)
 
