@@ -2,7 +2,7 @@
 |   Name     | GitHub |   Role  |
 |------------|--------|---------|
 |Juan Escobar|@Jjes07 |Developer|
-|Juan Díaz   |@ |Developer|
+|Juan Díaz   |@juanjosediazrodriguez |Developer|
 |Leidy Roldán|@ |Developer|
 
 ## 2. Product Vision Board
