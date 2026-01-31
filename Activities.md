@@ -52,10 +52,10 @@
 | RF4 | IF the user explores academic options, THEN THE SYSTEM COULD display research groups (seedbeds) according to the user’s area of preference |Could|
 | RF5 | IF the user consults general information, THEN THE SYSTEM MUST allow filtering of the information for greater clarity |Must|
 | RF6 | IF the user selects a preference regarding their career, THEN THE SYSTEM SHOULD display the complete roadmap for that preference in timeline style | Must      |
-| RF7 ||Must|
-| RF8 ||Must|
-| RF9 ||Must|
-| RF10 ||Must|
+| RF7 | IF the user defines their professional goals, THEN THE SYSTEM MUST allow the selection of career preferences based on what has already been completed or reviewed |Must|
+| RF8 | BEFORE the user accesses personalized functionalities, THE SYSTEM MUST allow login to the application |Must|
+| RF9 | IF the user consults a course, THEN THE SYSTEM MUST display the course credits |Must|
+| RF10 | IF the user views an academic semester, THEN THE SYSTEM MUST display the total number of credits per semester in numeric form |Must|
 | RF11 ||Must|
 | RF12 ||Must|
 | RF13 ||Should|
