@@ -48,10 +48,10 @@
 |-----|--------------------------|-----------|
 | RF1 | IF the user accesses the academic module, THEN THE SYSTEM MUST display the specializations, professional pathways, and areas of focus in a simple manner |Must|
 | RF2 | IF the user consults a course, THEN THE SYSTEM MUST display the course prerequisites and corequisites in an ordered and chronological manner|Must|
-| RF3 ||Should|
-| RF4 ||Could|
-| RF5 ||Must|
-| RF6 | If the user selects a preference regarding their career, then the system should display the complete roadmap for that preference in timeline style | Must      |
+| RF3 | IF the user reviews their academic plan, THEN THE SYSTEM SHOULD list suggested courses in an ordered and chronological manner |Should|
+| RF4 | IF the user explores academic options, THEN THE SYSTEM COULD display research groups (seedbeds) according to the user’s area of preference |Could|
+| RF5 | IF the user consults general information, THEN THE SYSTEM MUST allow filtering of the information for greater clarity |Must|
+| RF6 | IF the user selects a preference regarding their career, THEN THE SYSTEM SHOULD display the complete roadmap for that preference in timeline style | Must      |
 | RF7 ||Must|
 | RF8 ||Must|
 | RF9 ||Must|
