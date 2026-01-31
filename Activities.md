@@ -56,10 +56,10 @@
 | RF8 | BEFORE the user accesses personalized functionalities, THE SYSTEM MUST allow login to the application |Must|
 | RF9 | IF the user consults a course, THEN THE SYSTEM MUST display the course credits |Must|
 | RF10 | IF the user views an academic semester, THEN THE SYSTEM MUST display the total number of credits per semester in numeric form |Must|
-| RF11 ||Must|
-| RF12 ||Must|
-| RF13 ||Should|
-| RF14 ||Could|
+| RF11 | IF the user enters their preferences, THEN THE SYSTEM MUST suggest areas of focus based on those preferences |Must|
+| RF12 | IF the user configures their profile, THEN THE SYSTEM MUST allow the student to enter their preferences for greater personalization |Must|
+| RF13 | IF the user creates their academic profile, THEN THE SYSTEM SHOULD allow the student to enter their current semester to validate the academic process |Should|
+| RF14 | IF the user completes their academic planning, THEN THE SYSTEM COULD allow exporting the study plan in PDF format for easier viewing |Could|
 | RF15 ||Must|
 | RF16 ||Could|
 | RF17 ||Must|
