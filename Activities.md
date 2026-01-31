@@ -46,4 +46,30 @@
 
 | ID  | Functional requirement | Priority |
 |-----|--------------------------|-----------|
-| RF6 | Si el usuario selecciona una preferencia sobre la carrera entonces el sistema debe mostrar el roadmap completo sobre esa preferencia en estilo de linea de tiempo | Must      |
+| RF1 ||Must|
+| RF2 ||Must|
+| RF3 ||Should|
+| RF4 ||Could|
+| RF5 ||Must|
+| RF6 | If the user selects a preference regarding their career, then the system should display the complete roadmap for that preference in timeline style | Must      |
+| RF7 ||Must|
+| RF8 ||Must|
+| RF9 ||Must|
+| RF10 ||Must|
+| RF11 ||Must|
+| RF12 ||Must|
+| RF13 ||Should|
+| RF14 ||Could|
+| RF15 ||Must|
+| RF16 ||Could|
+| RF17 ||Must|
+| RF18 ||Should|
+| RF19 ||Could|
+| RF20 ||Could|
+| RF21 ||Could|
+| RF22 ||Should|
+| RF23 ||Should|
+| RF24 ||Must|
+| RF25 ||Must|
+| RF26 ||Should|
+| RF27 ||Could|
