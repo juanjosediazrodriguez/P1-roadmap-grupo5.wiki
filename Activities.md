@@ -60,16 +60,16 @@
 | RF12 | IF the user configures their profile, THEN THE SYSTEM MUST allow the student to enter their preferences for greater personalization |Must|
 | RF13 | IF the user creates their academic profile, THEN THE SYSTEM SHOULD allow the student to enter their current semester to validate the academic process |Should|
 | RF14 | IF the user completes their academic planning, THEN THE SYSTEM COULD allow exporting the study plan in PDF format for easier viewing |Could|
-| RF15 ||Must|
-| RF16 ||Could|
-| RF17 ||Must|
-| RF18 ||Should|
-| RF19 ||Could|
-| RF20 ||Could|
-| RF21 ||Could|
-| RF22 ||Should|
-| RF23 ||Should|
-| RF24 ||Must|
-| RF25 ||Must|
-| RF26 ||Should|
-| RF27 ||Could|
+| RF15 | WHEN the system generates the academic plan, THE SYSTEM MUST validate that the course sequence complies with the academic requirements to allow enrollment in the different courses |Must|
+| RF16 | IF the user consults a course, THEN THE SYSTEM COULD display the course language requirement for validation purposes |Could|
+| RF17 | IF the user selects a course, THEN THE SYSTEM MUST display the course description to provide prior knowledge of the course |Must|
+| RF18 | IF the user reviews their academic profile, THEN THE SYSTEM SHOULD display technology recommendations according to the user’s preferences |Should|
+| RF19 | IF the user defines career preferences, THEN THE SYSTEM COULD recommend companies related to those preferences |Could|
+| RF20 | IF the user consults a specialization, THEN THE SYSTEM COULD display the cost of the specialization in Colombian currency |Could|
+| RF21 | WHILE the user navigates the platform, THE SYSTEM COULD display career news and updates clearly and comprehensively |Could|
+| RF22 | IF the user wants to modify their profile, THEN THE SYSTEM SHOULD allow the user to edit career preferences to improve profile personalization |Should|
+| RF23 | IF the user decides to delete information, THEN THE SYSTEM SHOULD allow the user to delete career preferences to improve profile personalization |Should|
+| RF24 | IF the user updates their profile, THEN THE SYSTEM MUST allow the student to edit their interests to enhance profile personalization |Must|
+| RF25 | IF the user manages their profile, THEN THE SYSTEM MUST allow the user to delete the student’s interests to improve profile personalization |Must|
+| RF26 | IF the user progresses academically, THEN THE SYSTEM MUST allow the student to edit their current semester to ensure the information aligns with the profile |Should|
+| RF27 | IF the user explores academic opportunities, THEN THE SYSTEM COULD display exchange program options |Could|
