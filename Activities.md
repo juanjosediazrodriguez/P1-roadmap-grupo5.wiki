@@ -3,7 +3,7 @@
 |------------|--------|---------|
 |Juan Escobar|<code> @Jjes07 </code> |Developer|
 |Juan Díaz   |<code> @juanjosediazrodriguez </code>|Developer|
-|Leidy Roldán|<code> @ </code>|Developer|
+|Leidy Roldán|<code> @LeidyRoldan516 </code>|Developer|
 
 ## 2. Product Vision Board
 <img width="628" height="569" alt="image" src="https://github.com/user-attachments/assets/b8f62a53-e980-4519-996c-586f6071a262" />
@@ -46,8 +46,8 @@
 
 | ID  | Functional requirement | Priority |
 |-----|--------------------------|-----------|
-| RF1 ||Must|
-| RF2 ||Must|
+| RF1 | IF the user accesses the academic module, THEN THE SYSTEM MUST display the specializations, professional pathways, and areas of focus in a simple manner |Must|
+| RF2 | IF the user consults a course, THEN THE SYSTEM MUST display the course prerequisites and corequisites in an ordered and chronological manner|Must|
 | RF3 ||Should|
 | RF4 ||Could|
 | RF5 ||Must|
