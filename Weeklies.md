@@ -14,7 +14,7 @@
 | Leidy Roldán | Documented the functional requirements specifications with the structure defined in class | Minor complications when using GitHub | Begin drafting deliverable 1 |
 | Juan Díaz    | Created the Github Repository with the Backlog and Wiki | Focus on what the system should provide and not on how it will look | Create the project with Django |
 
-# Weekly 3 - 6 Ene 2026
+# Weekly 3 - 6 Fed 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
