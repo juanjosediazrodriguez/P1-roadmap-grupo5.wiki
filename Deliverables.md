@@ -1,8 +1,18 @@
-# Deliverable 1 - Project definition and Software Requirements Specification
+<!-- AQUÍ INICIA EL CONTENEDOR DEL ENTREGABLE 1 -->
+
+<!-- ------------------------------------------ -->
+
+<details>
+
+<summary><strong>Deliverable 1 - Project Definition and Software Requirements Specification</strong></summary>
+
+# Deliverable 1 - Project Definition and Software Requirements Specification
 
 ## 1. Introduction
 
 ### 1.1 Product Perspective
+
+CareerMap is a structured information web application for systems engineering students that provides clear information about each stage of their careers and personalized recommendations on professional specialization options. CareerMap is a solution built with the Django and Bootstrap frameworks.
 
 ### 1.2 Product Functions
 
@@ -22,6 +32,11 @@
 The main audience is systems engineering students at EAFIT University. Specifically, those who are between their third and eighth semesters, who already have technical knowledge but have not yet defined their area of specialization.
 
 ### 1.4 Limitations
+
+- **Integration:** The application does not integrate with the university’s academic or enrollment systems; all academic progress and planning data is entered manually by the user.
+- **Data Scope:** The system only supports the official curriculum and emphasis lines of the Systems Engineering program; changes to curricula or support for other programs are outside the scope of this project.
+- **Security:** The application does not store or process sensitive academic or personal data; security controls are limited to basic access protection.
+- **Availability & Performance:** The application is designed for limited concurrent usage and is not optimized for large-scale concurrent access; performance guarantees are provided only for a small number of simultaneous users.
 
 ## 2. Specific Requirements
 
@@ -90,3 +105,19 @@ The main audience is systems engineering students at EAFIT University. Specifica
 ## 3. Video
 
 ### Link:
+
+</details>
+
+<!-- ------------------------------------------ -->
+
+<!-- AQUÍ INICIA EL CONTENEDOR DEL ENTREGABLE 2 -->
+
+
+
+<!-- ------------------------------------------ -->
+
+<!-- AQUÍ INICIA EL CONTENEDOR DEL ENTREGABLE 3 -->
+
+
+
+<!-- ------------------------------------------ -->
