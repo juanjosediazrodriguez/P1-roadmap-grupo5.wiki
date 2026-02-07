@@ -9,7 +9,7 @@
 <img width="628" height="569" alt="image" src="https://github.com/user-attachments/assets/b8f62a53-e980-4519-996c-586f6071a262" />
 
 
-## 3. Requirements Prioritisation (MoSCoW)
+## 3. Requirements Prioritization (MoSCoW)
 
 | ID   | Functional Requirement | Priority |
 |------|------------------------|----------|
@@ -45,7 +45,7 @@
 ## 4. Requirements Specification (Using template)
 
 | ID  | Functional requirement | Priority |
-|-----|--------------------------|-----------|
+|-----|--------------------------|:---------:|
 | RF1 | IF the user accesses the academic module, THEN THE SYSTEM MUST display the specializations, professional pathways, and areas of focus in a simple manner |Must|
 | RF2 | IF the user consults a course, THEN THE SYSTEM MUST display the course prerequisites and corequisites in an ordered and chronological manner|Must|
 | RF3 | IF the user reviews their academic plan, THEN THE SYSTEM SHOULD list suggested courses in an ordered and chronological manner |Should|
