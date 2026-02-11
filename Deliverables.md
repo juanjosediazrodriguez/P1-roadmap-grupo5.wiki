@@ -76,11 +76,11 @@ The main audience is systems engineering students at EAFIT University. Specifica
 
 | ID | Requirement |
 |:--:|-------------|
-| US-01 |   |
-| US-02 |   |
-| US-03 |   |
-| US-04 |   |
-| US-05 |   |
+| US-01 | THE SYSTEM SHALL store user profile information including name, email, current semester, and selected career preferences |
+| US-02 | THE SYSTEM SHALL maintain a database of courses including course code, name, credits, description, prerequisites, corequisites, and language requirements |
+| US-03 | THE SYSTEM SHALL define a one-to-many relationship between specializations and courses, where one specialization can include multiple courses |
+| US-04 | THE SYSTEM SHALL ensure that course prerequisites must exist in the database before being assigned to another course |
+| US-05 | THE SYSTEM SHALL store user preference data persistently until the user explicitly deletes or modifies it |
 
 ### 2.3 Logical Database Requirements (LDR)
 
