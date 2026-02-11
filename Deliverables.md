@@ -76,21 +76,21 @@ The main audience is systems engineering students at EAFIT University. Specifica
 
 | ID | Requirement |
 |:--:|-------------|
-| US-01 |  |
-| US-02 |  |
-| US-03 |  |
-| US-04 |  |
-| US-05 |  |
+| US-01 | The web app shall allow a new user to generate an academic roadmap in less than 5 minutes without external assistance |
+| US-02 | The web app shall load each page in less than 3 seconds under normal internet conditions |
+| US-03 | The web app shall provide confirmation messages when a user saves, edits, or deletes career preferences |
+| US-04 | The web app shall display an error message indicating the incorrect input field and the required correction |
+| US-05 | The web app shall adapt its interface responsively when accessed from a mobile device without loss of functionality |
 
 ### 2.3 Logical Database Requirements (LDR)
 
 | ID | Requirement |
 |:--:|-------------|
-| LDR-01 |   |
-| LDR-02 |   |
-| LDR-03 |   |
-| LDR-04 |   |
-| LDR-05 |   |
+| LDR-01 | THE SYSTEM SHALL store user profile information including name, email, current semester, and selected career preferences |
+| LDR-02 | THE SYSTEM SHALL maintain a database of courses including course code, name, credits, description, prerequisites, corequisites, and language requirements  |
+| LDR-03 | THE SYSTEM SHALL define a one-to-many relationship between specializations and courses, where one specialization can include multiple courses  |
+| LDR-04 | THE SYSTEM SHALL ensure that course prerequisites must exist in the database before being assigned to another course  |
+| LDR-05 | THE SYSTEM SHALL store user preference data persistently until the user explicitly deletes or modifies it  |
 
 ### 2.4 Design Constraints (DC)
 
