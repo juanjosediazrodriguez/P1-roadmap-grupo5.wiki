@@ -73,3 +73,16 @@
 | RF25 | IF the user manages their profile, THEN THE SYSTEM MUST allow the user to delete the student’s interests to improve profile personalization |Must|
 | RF26 | IF the user progresses academically, THEN THE SYSTEM MUST allow the student to edit their current semester to ensure the information aligns with the profile |Should|
 | RF27 | IF the user explores academic opportunities, THEN THE SYSTEM COULD display exchange program options |Could|
+
+## 5. PITCH
+
+Have you ever tried to plan your entire academic career from the first semester to graduation... and ended up with five tabs open, an old PDF of the curriculum, and asking half the world what subjects to choose?
+
+That happened to us.
+Systems Engineering information is not centralized, is often out of date, and is scattered across websites, documents, and coordinators. Planning your career well requires time, patience, and, often, incomplete information.
+That's why we created CareerMap.
+We are Juan Escobar, Leidy Roldán, and Juan Rodríguez, and we developed a web application that centralizes all the relevant academic information about the program in one place. CareerMap allows students to view the complete career roadmap, explore areas of emphasis, learn about connections with specializations and seedbeds, and interactively plan semesters according to their preferences.
+But it's not just organized information.
+Our added value lies in the fact that CareerMap transforms static data into a visual and interactive experience that supports decision-making. Students can do more than just consult the curriculum: they can simulate trajectories, compare options, and understand how each decision impacts their academic path.
+Upon completion of the project, CareerMap will be a functional platform that allows students to explore the curriculum, plan semesters manually, visualize dependencies between subjects, and receive basic recommendations based on academic preferences. It does not replace the university's system; it complements it with a tool designed from the student's perspective.
+CareerMap seeks to turn academic uncertainty into informed planning.
