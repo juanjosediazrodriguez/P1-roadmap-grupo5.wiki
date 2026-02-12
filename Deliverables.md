@@ -46,16 +46,16 @@ The main audience is systems engineering students at EAFIT University. Specifica
 |-----|------------------------|----------|:------:|
 | RF1 | IF the user accesses the academic module, THEN THE SYSTEM MUST display the specializations, professional pathways, and areas of focus in a simple manner |Must|  |
 | RF2 | IF the user consults a course, THEN THE SYSTEM MUST display the course prerequisites and corequisites in an ordered and chronological manner|Must|  |
-| RF3 | IF the user reviews their academic plan, THEN THE SYSTEM SHOULD list suggested courses in an ordered and chronological manner |Should| S1 |
-| RF4 | IF the user explores academic options, THEN THE SYSTEM COULD display research groups (seedbeds) according to the user’s area of preference |Could| S1 |
+| RF3 | IF the user reviews their academic plan, THEN THE SYSTEM SHOULD list suggested courses in an ordered and chronological manner |Should|  |
+| RF4 | IF the user explores academic options, THEN THE SYSTEM COULD display research groups (seedbeds) according to the user’s area of preference |Could|  |
 | RF5 | IF the user consults general information, THEN THE SYSTEM MUST allow filtering of the information for greater clarity |Must|  |
 | RF6 | IF the user selects a preference regarding their career, THEN THE SYSTEM SHOULD display the complete roadmap for that preference in timeline style | Must |  |
-| RF7 | IF the user defines their professional goals, THEN THE SYSTEM MUST allow the selection of career preferences based on what has already been completed or reviewed |Must| S1 |
-| RF8 | BEFORE the user accesses personalized functionalities, THE SYSTEM MUST allow login to the application |Must| S1 |
+| RF7 | IF the user defines their professional goals, THEN THE SYSTEM MUST allow the selection of career preferences based on what has already been completed or reviewed |Must|  |
+| RF8 | BEFORE the user accesses personalized functionalities, THE SYSTEM MUST allow login to the application |Must|  |
 | RF9 | IF the user consults a course, THEN THE SYSTEM MUST display the course credits |Must|  |
 | RF10 | IF the user views an academic semester, THEN THE SYSTEM MUST display the total number of credits per semester in numeric form |Must|  |
 | RF11 | IF the user enters their preferences, THEN THE SYSTEM MUST suggest areas of focus based on those preferences |Must| S1 |
-| RF12 | IF the user configures their profile, THEN THE SYSTEM MUST allow the student to enter their preferences for greater personalization |Must| S1 |
+| RF12 | IF the user configures their profile, THEN THE SYSTEM MUST allow the student to enter their preferences for greater personalization |Must| |
 | RF13 | IF the user creates their academic profile, THEN THE SYSTEM SHOULD allow the student to enter their current semester to validate the academic process |Should| S1 |
 | RF14 | IF the user completes their academic planning, THEN THE SYSTEM COULD allow exporting the study plan in PDF format for easier viewing |Could|  |
 | RF15 | WHEN the system generates the academic plan, THE SYSTEM MUST validate that the course sequence complies with the academic requirements to allow enrollment in the different courses |Must|  |
