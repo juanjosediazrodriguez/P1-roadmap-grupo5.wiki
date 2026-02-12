@@ -96,11 +96,11 @@ The main audience is systems engineering students at EAFIT University. Specifica
 
 | ID | Constraint |
 |:--:|------------|
-| DC-01 |   |
-| DC-02 |   |
-| DC-03 |   |
-| DC-04 |   |
-| DC-05 |   |
+| DC-01 | The system shall be developed using the Django framewor  |
+| DC-02 | The system shall use Bootstrap for the user interface design |
+| DC-03 | The system shall be deployed in a web environment compatible with modern browsers (Chrome, Firefox, Edge)  |
+| DC-04 | The system shall store data using a relational database management system  |
+| DC-05 | The project shall be managed and documented using GitHub |
 
 ## 3. Video
 
