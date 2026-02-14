@@ -21,3 +21,11 @@
 | Juan Escobar | The 5 “must” functional requirements were prioritized for Sprint 1 | Select the most functional and practical “must” requirements for Sprint 1 | Start developing one of the assigned requirements and make sure to document it in the wiki for Deliverable 1 |
 | Leidy Roldán | Provided titles and descriptions for the Sprint 1 requirements | Specify the requirements in detail | Start developing one of the assigned requirements and make progress on Deliverable 1 |
 | Juan Díaz    | Organized the backlog with the assignments of my teammates for the completion of the requirements | Assignment of requirements to the other team members | Start developing one of the assigned requirements and verify its compliance |
+
+# Weekly 4 - 13 Feb 2026
+
+|   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------------|-----------------------------|-----------------------|-----------------------|
+| Juan Escobar | The first delivery was organized in the GitHub Wiki, especially the first section of the delivery, including perspectives, product functions, user characteristics, and constraints | Clearly define the product functions, user characteristics, and the constraints of the case | Start developing the assigned requirements for the web application and organize the Sprint 1 review |
+| Leidy Roldán | Delivery 1 was organized in the GitHub Wiki, particularly the second section, which includes functional requirements, usability requirements, database logical requirements, and design constraints | Define the usability requirements and the database logical requirements, as well as the constraints | Start developing the assigned requirements for the web application and organize the Sprint 1 review |
+| Juan Díaz    | The GitHub backlog was reorganized according to Delivery 1, following the guidelines | Categorize the requirements to be developed in each sprint | Start developing the assigned requirements for the web application and organize the Sprint 1 review |
