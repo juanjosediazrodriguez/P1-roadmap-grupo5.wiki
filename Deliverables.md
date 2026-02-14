@@ -104,7 +104,7 @@ The main audience is systems engineering students at EAFIT University. Specifica
 
 ## 3. Video
 
-### Link:
+### Link: https://youtu.be/tpzekuQx8mg?si=e41DEBoSKQN1urd9
 
 </details>
 
