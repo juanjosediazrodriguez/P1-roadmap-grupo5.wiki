@@ -44,33 +44,33 @@ The main audience is systems engineering students at EAFIT University. Specifica
 
 | ID  | Functional requirement | Priority | Sprint |
 |-----|------------------------|----------|:------:|
-| RF1 | IF the user accesses the academic module, THEN THE SYSTEM MUST display the specializations, professional pathways, and areas of focus in a simple manner |Must|  |
+| RF1 | IF the user accesses the academic module, THEN THE SYSTEM MUST display the specializations, professional pathways, and areas of focus in a simple manner |Must| S2 |
 | RF2 | IF the user consults a course, THEN THE SYSTEM MUST display the course prerequisites and corequisites in an ordered and chronological manner|Must| S1 |
-| RF3 | IF the user reviews their academic plan, THEN THE SYSTEM SHOULD list suggested courses in an ordered and chronological manner |Should|  |
-| RF4 | IF the user explores academic options, THEN THE SYSTEM COULD display research groups (seedbeds) according to the user’s area of preference |Could|  |
+| RF3 | IF the user reviews their academic plan, THEN THE SYSTEM SHOULD list suggested courses in an ordered and chronological manner |Should| S3 |
+| RF4 | IF the user explores academic options, THEN THE SYSTEM COULD display research groups (seedbeds) according to the user’s area of preference |Could| S4 |
 | RF5 | IF the user consults general information, THEN THE SYSTEM MUST allow filtering of the information for greater clarity |Must| S1 |
 | RF6 | IF the user selects a preference regarding their career, THEN THE SYSTEM SHOULD display the complete roadmap for that preference in timeline style | Must | S1 |
-| RF7 | IF the user defines their professional goals, THEN THE SYSTEM MUST allow the selection of career preferences based on what has already been completed or reviewed |Must|  |
-| RF8 | BEFORE the user accesses personalized functionalities, THE SYSTEM MUST allow login to the application |Must|  |
+| RF7 | IF the user defines their professional goals, THEN THE SYSTEM MUST allow the selection of career preferences based on what has already been completed or reviewed |Must| S2 |
+| RF8 | BEFORE the user accesses personalized functionalities, THE SYSTEM MUST allow login to the application |Must| S2 |
 | RF9 | IF the user consults a course, THEN THE SYSTEM MUST display the course credits |Must| S1 |
 | RF10 | IF the user views an academic semester, THEN THE SYSTEM MUST display the total number of credits per semester in numeric form |Must| S1 |
-| RF11 | IF the user enters their preferences, THEN THE SYSTEM MUST suggest areas of focus based on those preferences |Must|  |
-| RF12 | IF the user configures their profile, THEN THE SYSTEM MUST allow the student to enter their preferences for greater personalization |Must| |
-| RF13 | IF the user creates their academic profile, THEN THE SYSTEM SHOULD allow the student to enter their current semester to validate the academic process |Should|  |
-| RF14 | IF the user completes their academic planning, THEN THE SYSTEM COULD allow exporting the study plan in PDF format for easier viewing |Could|  |
+| RF11 | IF the user enters their preferences, THEN THE SYSTEM MUST suggest areas of focus based on those preferences |Must| S2 |
+| RF12 | IF the user configures their profile, THEN THE SYSTEM MUST allow the student to enter their preferences for greater personalization |Must| S2 |
+| RF13 | IF the user creates their academic profile, THEN THE SYSTEM SHOULD allow the student to enter their current semester to validate the academic process |Should| S3 |
+| RF14 | IF the user completes their academic planning, THEN THE SYSTEM COULD allow exporting the study plan in PDF format for easier viewing |Could| S4 |
 | RF15 | WHEN the system generates the academic plan, THE SYSTEM MUST validate that the course sequence complies with the academic requirements to allow enrollment in the different courses |Must| S1 |
-| RF16 | IF the user consults a course, THEN THE SYSTEM COULD display the course language requirement for validation purposes |Could|  |
-| RF17 | IF the user selects a course, THEN THE SYSTEM MUST display the course description to provide prior knowledge of the course |Must|  |
-| RF18 | IF the user reviews their academic profile, THEN THE SYSTEM SHOULD display technology recommendations according to the user’s preferences |Should|  |
-| RF19 | IF the user defines career preferences, THEN THE SYSTEM COULD recommend companies related to those preferences |Could|  |
-| RF20 | IF the user consults a specialization, THEN THE SYSTEM COULD display the cost of the specialization in Colombian currency |Could|  |
-| RF21 | WHILE the user navigates the platform, THE SYSTEM COULD display career news and updates clearly and comprehensively |Could|  |
-| RF22 | IF the user wants to modify their profile, THEN THE SYSTEM SHOULD allow the user to edit career preferences to improve profile personalization |Should|  |
-| RF23 | IF the user decides to delete information, THEN THE SYSTEM SHOULD allow the user to delete career preferences to improve profile personalization |Should|  |
-| RF24 | IF the user updates their profile, THEN THE SYSTEM MUST allow the student to edit their interests to enhance profile personalization |Must|  |
-| RF25 | IF the user manages their profile, THEN THE SYSTEM MUST allow the user to delete the student’s interests to improve profile personalization |Must|  |
-| RF26 | IF the user progresses academically, THEN THE SYSTEM MUST allow the student to edit their current semester to ensure the information aligns with the profile |Should|  |
-| RF27 | IF the user explores academic opportunities, THEN THE SYSTEM COULD display exchange program options |Could|  |
+| RF16 | IF the user consults a course, THEN THE SYSTEM COULD display the course language requirement for validation purposes |Could| S4 |
+| RF17 | IF the user selects a course, THEN THE SYSTEM MUST display the course description to provide prior knowledge of the course |Must| S2 |
+| RF18 | IF the user reviews their academic profile, THEN THE SYSTEM SHOULD display technology recommendations according to the user’s preferences |Should| S3 |
+| RF19 | IF the user defines career preferences, THEN THE SYSTEM COULD recommend companies related to those preferences |Could| S4 |
+| RF20 | IF the user consults a specialization, THEN THE SYSTEM COULD display the cost of the specialization in Colombian currency |Could| S4 |
+| RF21 | WHILE the user navigates the platform, THE SYSTEM COULD display career news and updates clearly and comprehensively |Could| S4 |
+| RF22 | IF the user wants to modify their profile, THEN THE SYSTEM SHOULD allow the user to edit career preferences to improve profile personalization |Should| S3 |
+| RF23 | IF the user decides to delete information, THEN THE SYSTEM SHOULD allow the user to delete career preferences to improve profile personalization |Should| S3 |
+| RF24 | IF the user updates their profile, THEN THE SYSTEM MUST allow the student to edit their interests to enhance profile personalization |Must| S2 |
+| RF25 | IF the user manages their profile, THEN THE SYSTEM MUST allow the user to delete the student’s interests to improve profile personalization |Must| S2 |
+| RF26 | IF the user progresses academically, THEN THE SYSTEM MUST allow the student to edit their current semester to ensure the information aligns with the profile |Should| S3 |
+| RF27 | IF the user explores academic opportunities, THEN THE SYSTEM COULD display exchange program options |Could| S4 |
 
 ### 2.2 Usability Requirements
 
