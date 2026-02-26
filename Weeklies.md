@@ -35,5 +35,5 @@
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
 | Juan Escobar | Complete RF17 and upgrade the search system to a live one | Unable to complete the second requirement (RF15) because the prerequisite and co-requisite system is not yet fully implemented. | Select the next requirements to work on and add more information in the web application |
-| Leidy Roldán | complete RF9 and RF10 |  |  |
+| Leidy Roldán | complete RF9 and RF10 | Waited for the course database to become available in order to complete my assigned requirements | Select the next requirements to work on |
 | Juan Díaz    | Implement the specialization and course models, complete RF1 and RF5, practice the pitch |  |  |
