@@ -40,6 +40,8 @@
 | RF25 | Delete student interests | Must |
 | RF26 | Edit the student’s current semester | Should |
 | RF27 | Display exchange program options | Could |
+| RF28 | Generate an academic roadmap automatically | Must |
+
 
 
 ## 4. Requirements Specification (Using template)
@@ -73,6 +75,8 @@
 | RF25 | IF the user manages their profile, THEN THE SYSTEM MUST allow the user to delete the student’s interests to improve profile personalization |Must|
 | RF26 | IF the user progresses academically, THEN THE SYSTEM MUST allow the student to edit their current semester to ensure the information aligns with the profile |Should|
 | RF27 | IF the user explores academic opportunities, THEN THE SYSTEM COULD display exchange program options |Could|
+| RF28 | IF the user enters their career preferences and current semester, THEN THE SYSTEM MUST generate an academic roadmap by semester, considering prerequisites, credits, and graduation requirements | Must |
+
 
 ## 5. PITCH
 
