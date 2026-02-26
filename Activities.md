@@ -27,7 +27,7 @@
 | RF12 | Enter student preferences | Must |
 | RF13 | Enter the student’s current semester | Should |
 | RF14 | Export the degree curriculum (study plan) | Could |
-| RF15 | Validate that the course sequence meets the requirements | Must |
+| RF15 | Validate that the course sequence meets the requirements (pre-requirements and co-requirements) | Must |
 | RF16 | Display language requirement for each course | Could |
 | RF17 | Display course description | Must |
 | RF18 | Show technology recommendations | Should |
