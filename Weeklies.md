@@ -1,4 +1,4 @@
-# Weekly 1 - 23 Jan 2026
+# Weekly 1 - 30 Jan 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
@@ -6,7 +6,7 @@
 | Leidy Roldán | Start the product vision board | None | Complete the Product Vision Board |
 | Juan Díaz    | Define the problem to be solved during the project | None | Create the project repository on GitHub |
 
-# Weekly 2 - 31 Jan 2026
+# Weekly 2 - 06 Jan 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
@@ -14,7 +14,7 @@
 | Leidy Roldán | Documented the functional requirements specifications with the structure defined in class | Minor complications when using GitHub | Begin drafting deliverable 1 |
 | Juan Díaz    | Created the Github Repository with the Backlog and Wiki | Focus on what the system should provide and not on how it will look | Create the project with Django |
 
-# Weekly 3 - 6 Feb 2026
+# Weekly 3 - 13 Feb 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
@@ -22,7 +22,7 @@
 | Leidy Roldán | Provided titles and descriptions for the Sprint 1 requirements | Specify the requirements in detail | Start developing one of the assigned requirements and make progress on Deliverable 1 |
 | Juan Díaz    | Organized the backlog with the assignments of my teammates for the completion of the requirements | Assignment of requirements to the other team members | Start developing one of the assigned requirements and verify its compliance |
 
-# Weekly 4 - 13 Feb 2026
+# Weekly 4 - 20 Feb 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
@@ -30,7 +30,7 @@
 | Leidy Roldán | Delivery 1 was organized in the GitHub Wiki, particularly the second section, which includes functional requirements, usability requirements, database logical requirements, and design constraints | Define the usability requirements and the database logical requirements, as well as the constraints | Start developing the assigned requirements for the web application and organize the Sprint 1 review |
 | Juan Díaz    | The GitHub backlog was reorganized according to Delivery 1, following the guidelines | Categorize the requirements to be developed in each sprint | Start developing the assigned requirements for the web application and organize the Sprint 1 review |
 
-# Weekly 5 - 20 Feb 2026
+# Weekly 5 - 27 Feb 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
