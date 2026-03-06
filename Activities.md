@@ -98,12 +98,12 @@ CareerMap seeks to turn academic uncertainty into informed planning.
 
 ## 6. Component Diagram
 
-<img width="628" height="569" alt="componentes_page-0001" src= "https://github.com/user-attachments/assets/322f4c37-0dab-49d1-af65-a4964524a8a7"/>
+<img width="680" height="528" alt="componentes_page-0001" src= "https://github.com/user-attachments/assets/322f4c37-0dab-49d1-af65-a4964524a8a7"/>
 
 ## 7. Database Diagram
 
-<img width="628" height="569" alt="persistencia_page-0001" src= "https://github.com/user-attachments/assets/fc0f8c98-0fc6-45b7-b029-24292c476f0b"/>
+<img width="680" height="528" alt="persistencia_page-0001" src= "https://github.com/user-attachments/assets/fc0f8c98-0fc6-45b7-b029-24292c476f0b"/>
 
 ## 8. Deployment Diagram
 
-<img width="628" height="569" alt="despliegue_page-0001" src= "https://github.com/user-attachments/assets/2beec6e3-8fc4-49e6-ba01-0a2cb830020d"/>
+<img width="680" height="528" alt="despliegue_page-0001" src= "https://github.com/user-attachments/assets/2beec6e3-8fc4-49e6-ba01-0a2cb830020d"/>
