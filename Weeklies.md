@@ -1,3 +1,14 @@
+<!-- Plantilla para las tablas -->
+<!-- 
+|   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------------|-----------------------------|-----------------------|-----------------------|
+| Juan Escobar |  |  |  |
+| Leidy Roldán |  |  |  |
+| Juan Díaz    |  |  |  |
+-->
+
+<!-- Informes semanales -->
+
 # Weekly 1 - 30 Jan 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
@@ -37,3 +48,11 @@
 | Juan Escobar | Complete RF17 and upgrade the search system to a live one | Unable to complete the second requirement (RF15) because the prerequisite and co-requisite system is not yet fully implemented. | Select the next requirements to work on and add more information in the web application |
 | Leidy Roldán | complete RF9 and RF10 | Waited for the course database to become available in order to complete my assigned requirements | Select the next requirements to work on |
 | Juan Díaz    | Implement the specialization and course models, complete RF1 and RF5, practice the pitch | The main challenge was understanding how SQLite data could be shared among all team members when each one has a different superuser configuration  | Continue working and learning to properly meet the remaining requirements of the project.  |
+
+# Weekly 6 - 6 Mar 2026
+
+|   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------------|-----------------------------|-----------------------|-----------------------|
+| Juan Escobar |  |  |  |
+| Leidy Roldán |  |  |  |
+| Juan Díaz    |  |  |  |
