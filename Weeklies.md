@@ -54,5 +54,5 @@
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
 | Juan Escobar |  |  |  |
-| Leidy Roldán |  |  |  |
+| Leidy Roldán | The requirements to be developed in Sprint 2 were selected, and the structure of the different data architecture diagrams was also reviewed and understood | The challenge was figuring out how the data would be stored and structured in order to represent it in the diagram, since it had not yet been considered for development | Start organizing the diagrams for Deliverable 2 |
 | Juan Díaz    |  |  |  |
