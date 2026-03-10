@@ -53,6 +53,6 @@
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
-| Juan Escobar |  |  |  |
+| Juan Escobar | The functional requirements to be developed in sprint 2 were assigned, feedback related to the presentation of sprint 1 was discussed, and assistance was provided in modeling the project architecture diagrams. | The team has not yet agreed on which libraries will be used in the project. Similarly, details still need to be clarified regarding how the upcoming models to be developed will be stored in the database. | Begin developing functional requirements and make the necessary modifications to diagrams or code to ensure consistency. |
 | Leidy Roldán | The requirements to be developed in Sprint 2 were selected, and the structure of the different data architecture diagrams was also reviewed and understood | The challenge was figuring out how the data would be stored and structured in order to represent it in the diagram, since it had not yet been considered for development | Start organizing the diagrams for Deliverable 2 |
 | Juan Díaz    |  |  |  |
