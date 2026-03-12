@@ -112,7 +112,77 @@ The main audience is systems engineering students at EAFIT University. Specifica
 
 <!-- AQUÍ INICIA EL CONTENEDOR DEL ENTREGABLE 2 -->
 
+<details>
 
+<summary><strong>Deliverable 2 - Solution Design + Functionality Preview</strong></summary>
+
+# Deliverable 2 - Solution Design + Functionality Preview
+
+## 1. Architecture & Data
+
+### 1.1 Deployment diagram
+
+<img/>
+
+Description:
+
+- 
+- 
+-
+
+### 1.2 Component Diagram
+
+<img/>
+
+Description:
+
+- 
+- 
+-
+
+### 1.2 Data Model
+
+<img/>
+
+Description:
+
+- 
+
+Entities:
+
+- 
+-
+-
+
+Relationships:
+
+-
+- 
+
+## 2. Mockups
+
+<img/>
+
+Views:
+
+-
+-
+-
+
+## 3. Repository
+
+### Link:
+
+- https://github.com/juanjosediazrodriguez/P1-roadmap-grupo5.git
+
+## 4. Video
+
+### Link:
+
+- 
+
+
+</details>
 
 <!-- ------------------------------------------ -->
 
