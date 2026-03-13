@@ -166,6 +166,13 @@ https://www.magicpatterns.com/c/2dngyalmgtafjtopsncrlz/preview
 
 Views:
 
+<img width="902" height="514" alt="image" src="https://github.com/user-attachments/assets/e0d2949d-cf1d-4163-9da1-3862db2b7287" />
+
+<img width="1900" height="876" alt="image" src="https://github.com/user-attachments/assets/bc49d5e3-bab2-45df-b8b0-756abfa0fd48" />
+
+<img width="1914" height="886" alt="image" src="https://github.com/user-attachments/assets/675a1e7c-4c16-438e-9fc7-311b4b138e71" />
+
+
 -
 -
 -
