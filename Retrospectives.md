@@ -22,18 +22,18 @@
 
 ## Continue (good practices)
 
--
--
--
+- We must follow the improvement suggestions given by the project managers and the course monitor.
+- We must continue giving feedback to each other within the team in order to improve the development of the project.
+- We must continue searching for information and methods to improve the development of the roadmap for this project.
 
 ## Start (improvements)
 
--
--
--
+- We must develop more functionalities for the project each week in order to see progress.
+- We must start being more organized with the Apps that we are adding to the project.
+- We must have a clearer understanding of the libraries that we are going to use for the proper development of the project.
 
 ## Stop (bottlenecks)
 
--
--
--
+- We must stop postponing the development of the requirements.
+- We must figure out how to properly organize the roadmap as it was planned.
+- We must implement better development practices.
