@@ -169,6 +169,76 @@ Relationships:
 
 - <img width="1398" height="834" alt="image" src="https://github.com/user-attachments/assets/3ba841ad-ff13-49bc-91e3-abff938e9ba9" />
 
+## What? — Main Content Groups
+
+### RF15 – Validate course sequence (prerequisites / corequisites)
+- Visual indicators on each course card  
+  - Orange dot = prerequisite  
+  - Purple dot = corequisite  
+- Course detail view with sections showing prerequisites and corequisites as clickable chips.
+
+### RF28 – Automatically generate the academic roadmap
+- Horizontal timeline with **9 semesters**, generated dynamically based on the selected specialization.
+- Specialization courses (semesters 6–9) are automatically inserted depending on the chosen specialization.
+
+### RF6 – Show roadmap by semester
+- 9 semester columns connected by a horizontal timeline.
+- Course cards stacked vertically inside each semester.
+- Each card shows:
+  - Course name
+  - Course code
+  - Credits
+  - Status
+
+### RF7 – Select career preferences
+- Form with multi-select chips for interests and technologies.
+- Radio buttons for career goals.
+- Dynamic panel showing personalized recommendations.
+
+### RF11 – Suggest focus areas based on preferences
+- Side panel with results including:
+  - Suggested focus area
+  - Recommended technology stack
+  - Key courses.
+
+### RF12 – Enter student preferences
+- Three input sections:
+  - Interests (chips)
+  - Technologies (chips)
+  - Career goal (radio buttons)
+
+---
+
+## Where? — Information Structure
+
+The page header contains the **title, subtitle, and the selected specialization badge** to give context to the user. The **main area** is the central workspace where the primary content appears. In the roadmap screen, it displays a **horizontal scrollable timeline with semester columns and course cards**. In the preferences screen, it shows a **form that occupies most of the page and contains the three sections: interests, technologies, and career goals**. A **side panel on the right side** is used to display additional information such as **recommended focus areas, technology stack, and key courses**, remaining visible while the user interacts with the main content.
+
+---
+
+## How? — User Interaction
+
+### RF6 – Semester roadmap
+→ The user navigates horizontally using ◀ ▶ buttons or scroll to explore the 9 semesters.
+
+### RF28 – Automatically generate roadmap
+→ The user goes to *Specializations* → clicks **"Explore Path"** → the app saves `selectedSpecialization` → the user is redirected to the Roadmap → semesters 6–9 are automatically filled with courses from that specialization.
+
+### RF15 – Validate prerequisites / corequisites
+→ The user clicks a course card in the roadmap → the course detail view opens → prerequisites and corequisites appear as clickable chips that navigate to related courses.
+
+### RF7 – Select preferences
+→ The user selects or deselects interests and technologies by clicking chips → selects a career goal with a radio button → clicks **"Save Preferences"**.
+
+### RF11 – Suggest focus areas
+→ After saving preferences → a loading animation appears → the right panel updates with personalized recommendations (focus area, technology stack, courses).
+
+### RF12 – Enter preferences
+→ Progressive 3-step form in the same view:
+1. Interests  
+2. Technologies  
+3. Career goal  
+
+Then the user clicks **Save**.
 
 
 ## 3. Repository
