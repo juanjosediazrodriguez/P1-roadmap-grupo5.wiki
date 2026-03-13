@@ -161,8 +161,7 @@ Relationships:
 
 ## 2. Mockups
 
-<img/>
-[Mockup](https://www.magicpatterns.com/c/2dngyalmgtafjtopsncrlz/preview)
+- https://www.magicpatterns.com/c/2dngyalmgtafjtopsncrlz/preview
 
 
 ## 3. Repository
