@@ -170,6 +170,8 @@ El modelo `User` tiene una relación **1 a 1** con `UserProfile`, y relaciones *
 
 - https://www.magicpatterns.com/c/2dngyalmgtafjtopsncrlz/preview
 
+Note: You can log in to the app using any email address (it must include an “@”) and a password.
+
 - <img width="1397" height="836" alt="image" src="https://github.com/user-attachments/assets/dc95b344-c9e5-439e-90b1-9e38e2435312" />
 
 - <img width="1416" height="835" alt="image" src="https://github.com/user-attachments/assets/8a5e315f-d015-4428-ae6f-bbad2d138cce" />
@@ -212,7 +214,7 @@ Finally, in the preferences section, students can select their interests and tec
 
 ### Link:
 
-- 
+- https://youtu.be/CLyfxrjDzHQ
 
 
 </details>
