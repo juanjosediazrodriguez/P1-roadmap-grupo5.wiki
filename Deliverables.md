@@ -142,22 +142,14 @@ Description:
 
 ### 1.2 Data Model
 
-<img/>
+<img width="1351" height="699" alt="DB drawio (1)" src="https://github.com/user-attachments/assets/85dc0672-b9be-45a9-9c5c-006280775822" />
 
-Description:
+auth → User
 
-- 
+accounts → UserProfile, Interest, CareerPreference
 
-Entities:
+roadmap → Specialization, Course, Roadmap, RoadmapSemester, course_specialization, course_prerequisite, course_corequisite, roadmap_semester_course
 
-- 
--
--
-
-Relationships:
-
--
-- 
 
 ## 2. Mockups
 
