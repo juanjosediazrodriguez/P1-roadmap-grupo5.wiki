@@ -122,13 +122,17 @@ The main audience is systems engineering students at EAFIT University. Specifica
 
 ### 1.1 Deployment diagram
 
-<img/>
+<img width="1381" height="541" alt="careermap_deploy drawio" src="https://github.com/user-attachments/assets/e9e0bfc7-2960-4a62-ba06-b1174bba168c" />
 
 Description:
 
-- 
-- 
--
+- Users on PC/mobile access the app via HTTP.
+- The Django project runs on a Linux VM (GCP). (_**Note:**_ _The project currently runs in django server on localhost. The plan is to deploy it on GCP Server in the future_)
+- OS tools: Python, pip, git.
+- Project deps from requirements.txt: Django, matplotlib, pandas.
+- Apps: roadmap, auth, accounts.
+- DB: SQLite3.
+- External over HTTP: Bootstrap (UI).
 
 ### 1.2 Component Diagram
 
