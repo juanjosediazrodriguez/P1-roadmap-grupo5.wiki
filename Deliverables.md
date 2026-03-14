@@ -122,7 +122,7 @@ The main audience is systems engineering students at EAFIT University. Specifica
 
 ### 1.1 Deployment diagram
 
-<img width="1381" height="541" alt="careermap_deploy drawio" src="https://github.com/user-attachments/assets/e9e0bfc7-2960-4a62-ba06-b1174bba168c" />
+<img width="1381" height="441" alt="careermap_deploy drawio" src="https://github.com/user-attachments/assets/e9e0bfc7-2960-4a62-ba06-b1174bba168c" />
 
 Description:
 
