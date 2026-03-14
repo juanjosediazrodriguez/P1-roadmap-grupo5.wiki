@@ -155,7 +155,7 @@ accounts → UserProfile, Interest, CareerPreference
 
 roadmap → Specialization, Course, Roadmap, RoadmapSemester, course_specialization, course_prerequisite, course_corequisite, roadmap_semester_course
 
-## auth
+### auth
 El modelo `User` tiene una relación **1 a 1** con `UserProfile`, y relaciones **1 a N** con `Interest`, `CareerPreference` y `Roadmap`, ya que un usuario puede tener múltiples intereses, preferencias y roadmaps generados.
 
 ### accounts
