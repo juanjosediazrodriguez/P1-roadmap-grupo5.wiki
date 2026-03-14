@@ -57,7 +57,7 @@
 | Leidy Roldán | The requirements to be developed in Sprint 2 were selected, and the structure of the different data architecture diagrams was also reviewed and understood | The challenge was figuring out how the data would be stored and structured in order to represent it in the diagram, since it had not yet been considered for development | Start organizing the diagrams for Deliverable 2 |
 | Juan Díaz    | The functional requirements assigned for Sprint 2 were reviewed, and the project architecture diagrams were analyzed to better understand the system structure. Additionally, participation in team discussions helped clarify how the different components of the project will be integrated. | Some questions arose regarding how information should be organized and how certain system elements should be represented in the diagrams. It was also necessary to clarify some details about the data structure to maintain consistency with the rest of the project. | Continue working on organizing the diagrams and support the development of the functional requirements to ensure they align with the defined system architecture. |
 
-# Weekly 6 - 14 Mar 2026
+# Weekly 7 - 14 Mar 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
