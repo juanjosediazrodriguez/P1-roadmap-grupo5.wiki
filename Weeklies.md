@@ -61,6 +61,6 @@
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
-| Juan Escobar | The RF2 has been completed, allowing users to view a course’s prerequisites and co-requisites; in addition, the user interface for the detailed course view has been improved. The deployment diagram proposed during Sprint 2 has been designed .| In order to proceed with my assigned tasks, I need to have the logic for other more complex RFs in this sprint developed, such as roadmap generation and user preference entry. | Complete the remaining functional requirements, work on the front end based on the mockups provided, and prepare the presentation for Sprint 2. |
+| Juan Escobar | The RF2 has been completed, allowing users to view a course’s prerequisites and co-requisites; in addition, the user interface for the detailed course view has been improved. The deployment diagram proposed during Sprint 2 has been designed.| In order to proceed with my assigned tasks, I need to have the logic for other more complex RFs in this sprint developed, such as roadmap generation and user preference entry. | Complete the remaining functional requirements, work on the front end based on the mockups provided, and prepare the presentation for Sprint 2. |
 | Leidy Roldán |  |  |  |
 | Juan Díaz    |  |  |  |
