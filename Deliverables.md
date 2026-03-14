@@ -137,12 +137,13 @@ Description:
 ### 1.2 Component Diagram
 
 <img/>
+<img width="1292" height="527" alt="image" src="https://github.com/user-attachments/assets/a1e661f5-d873-4e6d-b5a7-dcb80d2f6f89" />
 
 Description:
 
-- 
-- 
--
+- Auth: module responsible for user authentication within the system. It manages credential validation and controls access to the functionalities available to each user.
+- Roadmap: main module of the system where the student's academic roadmap is generated and displayed. In this module, available specializations, course descriptions, course credits, and semester credits are shown, and the necessary requirements to build the roadmap are validated. It also allows users to search for general academic information and suggests focus areas based on the user’s preferences.
+- Accounts: module responsible for managing user preferences within the system. In this module, the user can select and enter their academic preferences, which are later used by the system to suggest focus areas and personalize the academic roadmap.
 
 ### 1.2 Data Model
 
