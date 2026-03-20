@@ -64,3 +64,11 @@
 | Juan Escobar | The RF2 has been completed, allowing users to view a course’s prerequisites and co-requisites; in addition, the user interface for the detailed course view has been improved. The deployment diagram proposed during Sprint 2 has been designed.| In order to proceed with my assigned tasks, I need to have the logic for other more complex RFs in this sprint developed, such as roadmap generation and user preference entry. | Complete the remaining functional requirements, work on the front end based on the mockups provided, and prepare the presentation for Sprint 2. |
 | Leidy Roldán | The component diagram for Deliverable 2 was created, using the one developed in class as a guide. Some questions were also clarified regarding the implementation of the user preferences that need to be developed for Sprint 2|  There was some uncertainty about how to organize or implement the user preferences in the system, since these are functional requirements that were assigned to me for this sprint | Continued working on the development of functional requirements RF7 and RF12, using the previously created mockups as a reference |
 | Juan Díaz    |  |  |  |
+
+# Weekly 8 - 20 Mar 2026
+
+|   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------------|-----------------------------|-----------------------|-----------------------|
+| Juan Escobar |  |  |  |
+| Leidy Roldán |  |  |  |
+| Juan Díaz    |  |  |  |
