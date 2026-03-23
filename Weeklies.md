@@ -70,5 +70,5 @@
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
 | Juan Escobar |  |  |  |
-| Leidy Roldán |  |  |  |
+| Leidy Roldán | The user preference requirements were completed, and Deliverable 2 was prepared for review | In order to relate user preferences and suggest a specialization, similarity logic was added to the code, allowing calculations of how suitable each specialization is based on the selected preferences | The requirements to be developed in the next sprint will be planned, and improvements will be made to the website flow to make it more intuitive for the user |
 | Juan Díaz    |  |  |  |
