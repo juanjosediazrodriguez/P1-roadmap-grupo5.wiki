@@ -69,7 +69,7 @@
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
-| Juan Escobar |  |  |  |
+| Juan Escobar | The requirements for Sprint 2 have been completed, and the sections on trajectories and emphasis lines have been added. | Need for information on how the tracks and areas of emphasis work in conjunction with the specializations in order to incorporate them into the roadmap. | Try to incorporate elective courses and career-focused tracks into the roadmap and plan the requirements to be developed in the next sprint. |
 | Leidy Roldán | The user preference requirements were completed, and Deliverable 2 was prepared for review | In order to relate user preferences and suggest a specialization, similarity logic was added to the code, allowing calculations of how suitable each specialization is based on the selected preferences | The requirements to be developed in the next sprint will be planned, and improvements will be made to the website flow to make it more intuitive for the user |
 | Juan Díaz    |  |  |  |
 
@@ -77,6 +77,6 @@
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
-| Juan Escobar |  |  |  |
+| Juan Escobar | All core courses in the systems engineering program have been added, including electives, tracks, and areas of emphasis, along with a detailed overview of each one. | Because some courses encompass other courses—such as electives or tracks—which initially appear as a single course on the roadmap but show individual courses when viewed in detail, many courses are loaded in the initial view, which slows down performance. | Investigate how to implement a recommendation system in our application using the OpenIA or Gemini library, as was done in Workshop 3. |
 | Leidy Roldán |  |  |  |
 | Juan Díaz    |  |  |  |
