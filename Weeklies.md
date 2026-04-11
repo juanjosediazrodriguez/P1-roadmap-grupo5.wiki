@@ -80,3 +80,11 @@
 | Juan Escobar | All core courses in the systems engineering program have been added, including electives, tracks, and areas of emphasis, along with a detailed overview of each one. | Because some courses encompass other courses—such as electives or tracks—which initially appear as a single course on the roadmap but show individual courses when viewed in detail, many courses are loaded in the initial view, which slows down performance. | Investigate how to implement a recommendation system in our application using the OpenIA or Gemini library, as was done in Workshop 3. |
 | Leidy Roldán | A meeting was scheduled with the professor to clarify questions regarding the connections between emphasis tracks and specializations, since there is limited information available on the university’s website. Additionally, the undergraduate program flow for the Systems Engineering degree at EAFIT was explained. This information is essential for implementing the MVP as planned | Due to the lack of detailed information about courses and the overall structure of both undergraduate and graduate programs, it was necessary to consult the professor. This helped clarify key aspects and allowed us to properly align and organize the project according to the semester plan | The requirements for the next sprint will be planned. Additionally, we will continue defining how the integration of the OpenAI library will be implemented in the project |
 | Juan Díaz    |  |  |  |
+
+# Weekly 10 - 10 Apr 2026
+
+|   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------------|-----------------------------|-----------------------|-----------------------|
+| Juan Escobar |  |  |  |
+| Leidy Roldán |  |  |  |
+| Juan Díaz    |  |  |  |
