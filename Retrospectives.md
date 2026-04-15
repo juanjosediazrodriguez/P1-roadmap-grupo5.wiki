@@ -28,9 +28,9 @@
 
 ## Start (improvements)
 
-- We must develop more functionalities for the project each week in order to see progress.
-- We must start being more organized with the Apps that we are adding to the project.
-- We must have a clearer understanding of the libraries that we are going to use for the proper development of the project.
+- We need to add to the README the project URL to clone the repository, as well as instructions to run the requirements.txt file
+- We need to improve team communication and commitment, as one team member is not reporting weekly updates
+- We need to improve the naming and organization of the diagrams for better project understanding
 
 ## Stop (bottlenecks)
 
