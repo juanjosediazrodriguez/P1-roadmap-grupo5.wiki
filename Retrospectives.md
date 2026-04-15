@@ -37,3 +37,23 @@
 - We must stop postponing the development of the requirements.
 - We must figure out how to properly organize the roadmap as it was planned.
 - We must implement better development practices.
+
+# Retrospective — Deliverable 3 (D3)
+
+## Continue (good practices)
+
+-
+-
+-
+
+## Start (improvements)
+
+-
+-
+-
+
+## Stop (bottlenecks)
+
+-
+-
+-
