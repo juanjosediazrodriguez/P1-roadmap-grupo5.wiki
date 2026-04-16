@@ -223,6 +223,106 @@ Finally, in the preferences section, students can select their interests and tec
 
 <!-- AQUÍ INICIA EL CONTENEDOR DEL ENTREGABLE 3 -->
 
+<details>
 
+<summary><strong>Deliverable 3 - MVP Preview</strong></summary>
+
+# Deliverable 3 - MVIP
+
+## 1. Architecture & Data
+
+### 1.1 Deployment diagram
+
+<img/>
+
+## Changes in this sprint (vs. Deliverable 2):
+
+-
+-
+-
+-
+
+### 1.2 Component Diagram
+
+<img/>
+
+### Module descriptions (brief):
+
+-
+-
+-
+-
+
+### Changes in this sprint:
+
+-
+-
+-
+
+### 1.2 Data Model
+
+<img/>
+
+### Entities (current MVP):
+
+-
+-
+-
+-
+
+### Relationships:
+
+-
+-
+
+### Changes in this sprint:
+
+-
+-
+-
+
+## 2. Corporate Image
+
+
+### Brand elements (now applied across templates):
+
+### Name:
+ 
+### Slogan:
+ 
+### Palette:
+
+### UI usage:
+
+## 3. Repository
+
+### What we updated for MVP:
+
+-
+-
+-
+
+### Run instructions (from README):
+
+### Repo map (short):
+
+
+## 4. Video
+
+### Link:
+
+## 5. Project Management
+
+### 5.1. Backlog (excerpt — MVP scope)
+
+### 5.2. Weekly Meetings (sample log)
+
+### 5.3. Retrospective (Sprint Review follow-up)
+
+### Continue:
+### Start:
+### Stop:
+
+</details>
 
 <!-- ------------------------------------------ -->
