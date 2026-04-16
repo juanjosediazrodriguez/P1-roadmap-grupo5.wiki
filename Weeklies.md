@@ -85,6 +85,6 @@
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
-| Juan Escobar |  |  |  |
+| Juan Escobar | Interactive system features added with JavaScript: The roadmap can now be modified by moving courses, selecting electives, tracks, and areas of emphasis. A feature to clear user preferences has also been added. | We don't yet fully understand how the flexible tracks work, and there are simply too many of them, so the selection system for these paths hasn't been implemented yet, and a “Próximamente” label has been added. | Finalize the remaining functional requirements and conduct user experience testing to make improvements in this area. |
 | Leidy Roldán |  |  |  |
 | Juan Díaz    |  |  |  |
