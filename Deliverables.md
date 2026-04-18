@@ -301,7 +301,7 @@ Finally, in the preferences section, students can select their interests and tec
 
 ### Integrated in the main interface:
 
-<img width="1919" height="894" alt="image" src="https://github.com/user-attachments/assets/ee2a73d0-4c36-403e-a3ea-cbd9d9b92c7a" />
+<img width="1381" height="441" alt="CareerMap with Logo" src="https://github.com/user-attachments/assets/ee2a73d0-4c36-403e-a3ea-cbd9d9b92c7a" />
 
 ### UI usage: 
 Bootstrap 5 components for navigation and responsive layout, clean cards to display courses by semester, detail modals for prerequisites and corequisites, drag-and-drop interaction to reorganize the roadmap, and compact forms for authentication and preference management.
