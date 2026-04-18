@@ -260,7 +260,7 @@ Finally, in the preferences section, students can select their interests and tec
 
 ### 1.2 Data Model
 
-<img width="1351" height="699" alt="DB drawio (1)" src="https://github.com/user-attachments/assets/85dc0672-b9be-45a9-9c5c-006280775822" />
+<img width="1351" height="699" alt="DB drawio (1)" src="https://github.com/user-attachments/assets/85dc0672-b9be-45a9-9c5c-006280775822" /><br>
 
 
 Authentication & Authorization (Django) → User
