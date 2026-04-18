@@ -243,7 +243,7 @@ Finally, in the preferences section, students can select their interests and tec
 
 ### 1.2 Component Diagram
 
-<img width="1200" height="628" alt="Component Diagram  drawio (1)" src="https://github.com/user-attachments/assets/a5c7aa38-5e9f-4dee-ad06-92c8f652a424" />
+<img width="1200" height="569" alt="Component Diagram  drawio (2)" src="https://github.com/user-attachments/assets/d2e99a97-e3c7-4953-84c7-51edf2ec5211" />
 
 ### Module descriptions (brief):
 
