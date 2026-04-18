@@ -310,6 +310,8 @@ Bootstrap 5 components for navigation and responsive layout, clean cards to disp
 
 - https://youtu.be/Tt8gR6DHRf0
 
+#### Note: The video has been sped up a bit for time reasons, but if you want to watch it at its original speed, set the playback speed to 0.85.
+
 </details>
 
 <!-- ------------------------------------------ -->
