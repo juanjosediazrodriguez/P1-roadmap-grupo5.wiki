@@ -17,6 +17,8 @@
 | Leidy Roldán | Start the product vision board | None | Complete the Product Vision Board |
 | Juan Díaz    | Define the problem to be solved during the project | None | Create the project repository on GitHub |
 
+---
+
 # Weekly 2 - 06 Jan 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
@@ -24,6 +26,8 @@
 | Juan Escobar | Prioritized 27 functional requirements using the MoSCoW method | Separate functional requirements atomically | Learn more about Django to start development |
 | Leidy Roldán | Documented the functional requirements specifications with the structure defined in class | Minor complications when using GitHub | Begin drafting deliverable 1 |
 | Juan Díaz    | Created the Github Repository with the Backlog and Wiki | Focus on what the system should provide and not on how it will look | Create the project with Django |
+
+---
 
 # Weekly 3 - 13 Feb 2026
 
@@ -33,6 +37,8 @@
 | Leidy Roldán | Provided titles and descriptions for the Sprint 1 requirements | Specify the requirements in detail | Start developing one of the assigned requirements and make progress on Deliverable 1 |
 | Juan Díaz    | Organized the backlog with the assignments of my teammates for the completion of the requirements | Assignment of requirements to the other team members | Start developing one of the assigned requirements and verify its compliance |
 
+---
+
 # Weekly 4 - 20 Feb 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
@@ -40,6 +46,8 @@
 | Juan Escobar | The first delivery was organized in the GitHub Wiki, especially the first section of the delivery, including perspectives, product functions, user characteristics, and constraints | Clearly define the product functions, user characteristics, and the constraints of the case | Start developing the assigned requirements for the web application and organize the Sprint 1 review |
 | Leidy Roldán | Delivery 1 was organized in the GitHub Wiki, particularly the second section, which includes functional requirements, usability requirements, database logical requirements, and design constraints | Define the usability requirements and the database logical requirements, as well as the constraints | Start developing the assigned requirements for the web application and organize the Sprint 1 review |
 | Juan Díaz    | The GitHub backlog was reorganized according to Delivery 1, following the guidelines | Categorize the requirements to be developed in each sprint | Start developing the assigned requirements for the web application and organize the Sprint 1 review |
+
+---
 
 # Weekly 5 - 27 Feb 2026
 
@@ -49,6 +57,8 @@
 | Leidy Roldán | complete RF9 and RF10 | Waited for the course database to become available in order to complete my assigned requirements | Select the next requirements to work on |
 | Juan Díaz    | Implement the specialization and course models, complete RF1 and RF5, practice the pitch | The main challenge was understanding how SQLite data could be shared among all team members when each one has a different superuser configuration  | Continue working and learning to properly meet the remaining requirements of the project.  |
 
+---
+
 # Weekly 6 - 6 Mar 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
@@ -56,6 +66,8 @@
 | Juan Escobar | The functional requirements to be developed in sprint 2 were assigned, feedback related to the presentation of sprint 1 was discussed, and assistance was provided in modeling the project architecture diagrams. | The team has not yet agreed on which libraries will be used in the project. Similarly, details still need to be clarified regarding how the upcoming models to be developed will be stored in the database. | Begin developing functional requirements and make the necessary modifications to diagrams or code to ensure consistency. |
 | Leidy Roldán | The requirements to be developed in Sprint 2 were selected, and the structure of the different data architecture diagrams was also reviewed and understood | The challenge was figuring out how the data would be stored and structured in order to represent it in the diagram, since it had not yet been considered for development | Start organizing the diagrams for Deliverable 2 |
 | Juan Díaz    | The functional requirements assigned for Sprint 2 were reviewed, and the project architecture diagrams were analyzed to better understand the system structure. Additionally, participation in team discussions helped clarify how the different components of the project will be integrated. | Some questions arose regarding how information should be organized and how certain system elements should be represented in the diagrams. It was also necessary to clarify some details about the data structure to maintain consistency with the rest of the project. | Continue working on organizing the diagrams and support the development of the functional requirements to ensure they align with the defined system architecture. |
+
+---
 
 # Weekly 7 - 14 Mar 2026
 
@@ -65,6 +77,8 @@
 | Leidy Roldán | The component diagram for Deliverable 2 was created, using the one developed in class as a guide. Some questions were also clarified regarding the implementation of the user preferences that need to be developed for Sprint 2|  There was some uncertainty about how to organize or implement the user preferences in the system, since these are functional requirements that were assigned to me for this sprint | Continued working on the development of functional requirements RF7 and RF12, using the previously created mockups as a reference |
 | Juan Díaz    |Supported the development of Sprint 2 functional requirements from the backend side, structuring models for courses, prerequisites, and academic relationships. Also contributed to the initial integration with views for course visualization and detailed information display | TDependency on more complex requirements such as roadmap generation and user preference handling, which limited full backend–frontend integration. There were also initial challenges with data structuring |Continue backend–frontend integration, support the development of remaining sprint requirements, and start working on the base logic for roadmap generation  |
 
+---
+
 # Weekly 8 - 20 Mar 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
@@ -72,6 +86,8 @@
 | Juan Escobar | The requirements for Sprint 2 have been completed, and the sections on trajectories and emphasis lines have been added. | Need for information on how the tracks and areas of emphasis work in conjunction with the specializations in order to incorporate them into the roadmap. | Try to incorporate elective courses and career-focused tracks into the roadmap and plan the requirements to be developed in the next sprint. |
 | Leidy Roldán | The user preference requirements were completed, and Deliverable 2 was prepared for review | In order to relate user preferences and suggest a specialization, similarity logic was added to the code, allowing calculations of how suitable each specialization is based on the selected preferences | The requirements to be developed in the next sprint will be planned, and improvements will be made to the website flow to make it more intuitive for the user |
 | Juan Díaz    | Progress was made in integrating backend logic with the components developed by the team, enabling handling of more complex relationships such as tracks and emphasis lines. Also supported structuring data needed to connect user preferences with possible specializations  | Complexity in the interaction between multiple entities (courses, tracks, emphasis lines, and specializations) made it difficult to maintain data consistency. Additionally, inter-module dependencies required constant coordination with the team | Consolidate entity relationship logic, improve data consistency, and support the connection between user preferences and roadmap generation. Continue strengthening system integration |
+
+---
 
 # Weekly 9 - 27 Mar 2026
 
@@ -81,6 +97,8 @@
 | Leidy Roldán | A meeting was scheduled with the professor to clarify questions regarding the connections between emphasis tracks and specializations, since there is limited information available on the university’s website. Additionally, the undergraduate program flow for the Systems Engineering degree at EAFIT was explained. This information is essential for implementing the MVP as planned | Due to the lack of detailed information about courses and the overall structure of both undergraduate and graduate programs, it was necessary to consult the professor. This helped clarify key aspects and allowed us to properly align and organize the project according to the semester plan | The requirements for the next sprint will be planned. Additionally, we will continue defining how the integration of the OpenAI library will be implemented in the project |
 | Juan Díaz    | Contributed to consolidating the overall system by integrating course, track, and emphasis line logic into the main application flow  | The high complexity of the roadmap structure created challenges in terms of performance and data organization. Additionally, defining how to integrate recommendation logic with existing data was a challenge  | Optimize data handling and queries to improve performance, and move forward with implementing the recommendation system. Support defining how these features will be integrated into the user flow |
 
+---
+
 # Weekly 10 - 10 Apr 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
@@ -89,6 +107,11 @@
 | Leidy Roldán | The user experience feedback from our classmates was taken into account in order to implement improvements. Additionally, the development of new requirements was planned, as they were not clearly defined at the beginning | It is not entirely clear whether we should ask the user about the semester they are currently taking, since this information does not provide much value. However, asking too many questions could become overwhelming for the user when using the web application | Develop the requirements assigned for Sprint 3, as well as update and improve the component diagram |
 | Juan Díaz    |  |  |  |
 
+### Note:
+We met with the managers and discussed the requirements that were beginning to be developed. We identified the login as the most complex requirement, but we were confident that we could complete all the proposed requirements for this sprint. We also shared recommendations from another team aimed at improving the user experience, and the managers helped us focus on— and reaffirm— the changes that are more aligned with the project's vision.
+
+---
+
 # Weekly 11 - 17 Apr 2026
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
@@ -96,3 +119,8 @@
 | Juan Escobar |  |  |  |
 | Leidy Roldán | The development of the requirements assigned for Sprint 3 was started, along with updating and improving the component diagram for Deliverable 3, including evidence from a potential user for our project | The login component was not fully understood, particularly how it was handled directly with Django’s component, leading to some confusion regarding the structure | Continue developing the assigned requirements and prepare the pitch for the review |
 | Juan Díaz    |  |  |  |
+
+### Note: 
+We held a meeting with the managers where we presented our progress, and they mentioned that the project development is going very well. They asked whether we needed help with any functional requirements, but since we already had significant progress for this sprint, it was not necessary. They also provided some feedback based on what they observed, and then we concluded the meeting.
+
+---
