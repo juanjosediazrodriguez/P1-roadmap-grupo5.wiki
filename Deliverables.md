@@ -260,19 +260,22 @@ Finally, in the preferences section, students can select their interests and tec
 
 ### 1.2 Data Model
 
-<img/>
+<img width="1351" height="699" alt="DB drawio (1)" src="https://github.com/user-attachments/assets/85dc0672-b9be-45a9-9c5c-006280775822" />
 
-### Entities (current MVP):
+Authentication & Authorization (Django) → User
 
--
--
--
--
+accounts → UserProfile, Interest, CareerPreference
 
-### Relationships:
+roadmap → Specialization, Course, Roadmap, RoadmapSemester, course_specialization, course_prerequisite, course_corequisite, roadmap_semester_course
 
--
--
+### Authentication & Authorization (Django)
+El modelo `User` tiene una relación **1 a 1** con `UserProfile`, y relaciones **1 a N** con `Interest`, `CareerPreference` y `Roadmap`, ya que un usuario puede tener múltiples intereses, preferencias y roadmaps generados.
+
+### accounts
+`UserProfile` extiende al usuario con una relación **1 a 1**. `Interest` y `CareerPreference` se relacionan **N a 1** con `User`. Adicionalmente, `CareerPreference` tiene una relación **N a 1** con `Specialization`, indicando que una preferencia apunta a una especialización específica.
+
+### roadmap
+`Specialization` y `Course` se relacionan a través de la tabla intermedia `course_specialization` (**M a N**). `Course` se relaciona consigo mismo mediante `course_prerequisite` y `course_corequisite` (**M a N reflexivas**). `Roadmap` se relaciona **N a 1** con `User` y `Specialization`. `RoadmapSemester` se relaciona **N a 1** con `Roadmap`, y a través de `roadmap_semester_course` (**M a N**) con `Course`, representando los cursos asignados a cada semestre del roadmap.
 
 ### Changes in this sprint:
 
