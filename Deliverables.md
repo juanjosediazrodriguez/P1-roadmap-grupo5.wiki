@@ -291,14 +291,14 @@ Finally, in the preferences section, students can select their interests and tec
  
 ### Palette:
 
-Primary institutional blue: #0057B8
-Deep blue: #003B7A
-Technological cyan: #00B8D9
-Achievement green: #22C55E
-Accent orange: #F97316
-Base white: #FFFFFF
-Light background gray: #F5F7FA
-Text gray: #1F2937
+  - Primary institutional blue: #0057B8
+  - Deep blue: #003B7A
+  - Technological cyan: #00B8D9
+  - Achievement green: #22C55E
+  - Accent orange: #F97316
+  - Base white: #FFFFFF
+  - Light background gray: #F5F7FA
+  - Text gray: #1F2937
 
 ### UI usage:
 
