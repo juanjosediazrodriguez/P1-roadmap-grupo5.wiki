@@ -300,7 +300,8 @@ Finally, in the preferences section, students can select their interests and tec
   - Light background gray: #F5F7FA
   - Text gray: #1F2937
 
-### UI usage: Bootstrap 5 components for navigation and responsive layout, clean cards to display courses by semester, detail modals for prerequisites and corequisites, drag-and-drop interaction to reorganize the roadmap, and compact forms for authentication and preference management.
+### UI usage: 
+Bootstrap 5 components for navigation and responsive layout, clean cards to display courses by semester, detail modals for prerequisites and corequisites, drag-and-drop interaction to reorganize the roadmap, and compact forms for authentication and preference management.
 
 ## 3. Repository
 
