@@ -262,6 +262,7 @@ Finally, in the preferences section, students can select their interests and tec
 
 <img width="1351" height="699" alt="DB drawio (1)" src="https://github.com/user-attachments/assets/85dc0672-b9be-45a9-9c5c-006280775822" />
 
+
 Authentication & Authorization (Django) → User
 
 accounts → UserProfile, Interest, CareerPreference
@@ -269,19 +270,20 @@ accounts → UserProfile, Interest, CareerPreference
 roadmap → Specialization, Course, Roadmap, RoadmapSemester, course_specialization, course_prerequisite, course_corequisite, roadmap_semester_course
 
 ### Authentication & Authorization (Django)
-El modelo `User` tiene una relación **1 a 1** con `UserProfile`, y relaciones **1 a N** con `Interest`, `CareerPreference` y `Roadmap`, ya que un usuario puede tener múltiples intereses, preferencias y roadmaps generados.
+The `User` model has a **one-to-one** relationship with `UserProfile`, and **one-to-many** relationships with `Interest`, `CareerPreference`, and `Roadmap`, since a user can have multiple interests, preferences, and generated roadmaps.
 
 ### accounts
-`UserProfile` extiende al usuario con una relación **1 a 1**. `Interest` y `CareerPreference` se relacionan **N a 1** con `User`. Adicionalmente, `CareerPreference` tiene una relación **N a 1** con `Specialization`, indicando que una preferencia apunta a una especialización específica.
+`UserProfile` extends the user with a **1-to-1** relationship. `Interest` and `CareerPreference` have **N-to-1** relationships with `User`. Additionally, `CareerPreference` has an **N-to-1** relationship with `Specialization`, indicating that a preference points to a specific specialization.
 
 ### roadmap
-`Specialization` y `Course` se relacionan a través de la tabla intermedia `course_specialization` (**M a N**). `Course` se relaciona consigo mismo mediante `course_prerequisite` y `course_corequisite` (**M a N reflexivas**). `Roadmap` se relaciona **N a 1** con `User` y `Specialization`. `RoadmapSemester` se relaciona **N a 1** con `Roadmap`, y a través de `roadmap_semester_course` (**M a N**) con `Course`, representando los cursos asignados a cada semestre del roadmap.
+`Specialization` and `Course` are related through the intermediate table `course_specialization` (**M to N**). `Course` is related to itself via `course_prerequisite` and `course_corequisite` (**reflexive M to N**). `Roadmap` has an **N-to-1** relationship with `User` and `Specialization`. `RoadmapSemester` has an **N-to-1** relationship with `Roadmap`, and through `roadmap_semester_course` (**M-to-N**) with `Course`, representing the courses assigned to each semester of the roadmap.
 
 ### Changes in this sprint:
 
--
--
--
+No major changes were made, but to mention a few minor adjustments:
+
+- Courses can now also be part of a track or emphasis line.
+- In the last sprint, User was proposed to be part of auth, but it is now managed directly from the Django database: Authentication & Authorization.
 
 ## 2. Corporate Image
 
