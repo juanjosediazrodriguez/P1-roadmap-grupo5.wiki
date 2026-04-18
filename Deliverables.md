@@ -303,18 +303,6 @@ Finally, in the preferences section, students can select their interests and tec
 ### UI usage: 
 Bootstrap 5 components for navigation and responsive layout, clean cards to display courses by semester, detail modals for prerequisites and corequisites, drag-and-drop interaction to reorganize the roadmap, and compact forms for authentication and preference management.
 
-## 3. Repository
-
-### What we updated for MVP:
-
--
--
--
-
-### Run instructions (from README):
-
-### Repo map (short):
-
 
 ## 4. Video
 
