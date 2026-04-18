@@ -285,9 +285,9 @@ Finally, in the preferences section, students can select their interests and tec
 
 ### Brand elements (now applied across templates):
 
-### Name:
+### Name: CareerMap EAFIT
  
-### Slogan:
+### Slogan: “The map for those who want to go far.”
  
 ### Palette:
 
