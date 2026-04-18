@@ -227,7 +227,7 @@ Finally, in the preferences section, students can select their interests and tec
 
 <summary><strong>Deliverable 3 - MVP Preview</strong></summary>
 
-# Deliverable 3 - MVIP
+# Deliverable 3 - MVP
 
 ## 1. Architecture & Data
 
@@ -285,6 +285,10 @@ Finally, in the preferences section, students can select their interests and tec
 ### Brand elements (now applied across templates):
 
 ### Name: CareerMap EAFIT
+
+### Logo:
+
+<img width="344" height="85" alt="CareerMap_logo_v2" src="https://github.com/user-attachments/assets/8d28eefd-61c6-497b-a425-28763aedee58" />
  
 ### Slogan: “The map for those who want to go far.”
  
