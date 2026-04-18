@@ -233,14 +233,13 @@ Finally, in the preferences section, students can select their interests and tec
 
 ### 1.1 Deployment diagram
 
-<img/>
+<img width="1381" height="441" alt="careermap_deploy_V2 drawio" src="https://github.com/user-attachments/assets/8b98a239-1f80-46dd-9c43-0c504d67a8cc" />
 
 ## Changes in this sprint (vs. Deliverable 2):
 
--
--
--
--
+- The “auth” app was removed because we decided to use Django's built-in “Authentication & Authorization” system instead during this sprint to manage user accounts. 
+- The Track and Emphasis Line models were added to the database.
+- A small correction: the old “roadmap” model is now called “RoadmapState,” as it appears in the current project.
 
 ### 1.2 Component Diagram
 
