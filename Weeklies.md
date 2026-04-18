@@ -116,7 +116,7 @@ We met with the managers and discussed the requirements that were beginning to b
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
-| Juan Escobar |  |  |  |
+| Juan Escobar | The system that allows students to link a emphasis line with a specialization has begun to be implemented. The fixture files have also been updated to reflect the current status of the program. | There are currently some bugs in the add specialization system because the emphasis courses overlap with the first semester of some specializations. | Fix existing bugs related to adding and changing specializations, and continue improving the user experience. |
 | Leidy Roldán | The development of the requirements assigned for Sprint 3 was started, along with updating and improving the component diagram for Deliverable 3, including evidence from a potential user for our project | The login component was not fully understood, particularly how it was handled directly with Django’s component, leading to some confusion regarding the structure | Continue developing the assigned requirements and prepare the pitch for the review |
 | Juan Díaz    |  |  |  |
 
