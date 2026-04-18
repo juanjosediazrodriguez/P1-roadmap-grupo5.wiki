@@ -86,5 +86,13 @@
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
 | Juan Escobar | Interactive system features added with JavaScript: The roadmap can now be modified by moving courses, selecting electives, tracks, and areas of emphasis. A feature to clear user preferences has also been added. | We don't yet fully understand how the flexible tracks work, and there are simply too many of them, so the selection system for these paths hasn't been implemented yet, and a “Próximamente” label has been added. | Finalize the remaining functional requirements and conduct user experience testing to make improvements in this area. |
-| Leidy Roldán |  |  |  |
+| Leidy Roldán | The user experience feedback from our classmates was taken into account in order to implement improvements. Additionally, the development of new requirements was planned, as they were not clearly defined at the beginning | It is not entirely clear whether we should ask the user about the semester they are currently taking, since this information does not provide much value. However, asking too many questions could become overwhelming for the user when using the web application | Develop the requirements assigned for Sprint 3, as well as update and improve the component diagram |
+| Juan Díaz    |  |  |  |
+
+# Weekly 11 - 17 Apr 2026
+
+|   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------------|-----------------------------|-----------------------|-----------------------|
+| Juan Escobar |  |  |  |
+| Leidy Roldán | The development of the requirements assigned for Sprint 3 was started, along with updating and improving the component diagram for Deliverable 3, including evidence from a potential user for our project | The login component was not fully understood, particularly how it was handled directly with Django’s component, leading to some confusion regarding the structure | Continue developing the assigned requirements and prepare the pitch for the review |
 | Juan Díaz    |  |  |  |
