@@ -247,16 +247,14 @@ Finally, in the preferences section, students can select their interests and tec
 
 ### Module descriptions (brief):
 
--
--
--
--
+- The roadmap component centralizes the visualization and generation of the undergraduate academic plan, organizing courses by semester and displaying information such as credits and course descriptions. Additionally, it uses the logic defined in views.py to build the roadmap, validate academic relationships, and present the information interactively.
+- The accounts component manages user authentication and personalization, including registration, login, logout, and the management of academic preferences.
 
 ### Changes in this sprint:
 
--
--
--
+- The names of the functional requirements (FRs) were corrected according to the implemented functionalities, including those directly implemented within views.py.
+- The remaining FRs for Sprint 3 were added.
+- The auth component was removed.
 
 ### 1.2 Data Model
 
