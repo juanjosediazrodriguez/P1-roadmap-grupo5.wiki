@@ -42,18 +42,17 @@
 
 ## Continue (good practices)
 
--
--
--
+- We should continue relying on the project managers to consider recommendations and resolve doubts.
+- We should keep providing feedback within the team to be more efficient in the project development.
+- We should continue focusing on the user experience when using our web application.
 
 ## Start (improvements)
 
--
--
--
+- We need to improve the student preference options, as they are not well aligned with the Systems Engineering program at EAFIT University.
+- We need to improve the question about the student’s current semester by providing guidance, especially for those taking courses from different semesters.
 
 ## Stop (bottlenecks)
 
--
--
--
+- We should stop over-perfecting the visualization and organization of the code structure, since this is an MVP and it already meets its purpose.
+- We should stop postponing functional requirements that are necessary for the final MVP.
+- We should stop over-refining the user experience at the expense of delaying other requirements needed for the project development.
