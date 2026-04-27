@@ -124,3 +124,9 @@ We met with the managers and discussed the requirements that were beginning to b
 We held a meeting with the managers where we presented our progress, and they mentioned that the project development is going very well. They asked whether we needed help with any functional requirements, but since we already had significant progress for this sprint, it was not necessary. They also provided some feedback based on what they observed, and then we concluded the meeting.
 
 ---
+
+|   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------------|-----------------------------|-----------------------|-----------------------|
+| Juan Escobar |  |  |  |
+| Leidy Roldán | The completion of the assigned requirements RF-03 and RF-13 was achieved. Additionally, the pitch was successfully delivered during the review | I faced difficulties with the profile template, as I was not very clear about what information it should include or how to structure it | Plan the requirements to be developed for this final sprint and determine which ones cannot be completed or are not as relevant |
+| Juan Díaz    |  |  |  |
