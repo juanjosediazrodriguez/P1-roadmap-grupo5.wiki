@@ -125,6 +125,8 @@ We held a meeting with the managers where we presented our progress, and they me
 
 ---
 
+# Weekly 12 - 24 Apr 2026
+
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
 | Juan Escobar |  |  |  |
