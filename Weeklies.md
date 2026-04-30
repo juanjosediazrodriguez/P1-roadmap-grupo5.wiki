@@ -129,6 +129,17 @@ We held a meeting with the managers where we presented our progress, and they me
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
-| Juan Escobar |  |  |  |
+| Juan Escobar | The bug related to linking specializations with areas of emphasis has been fixed. | With the new user registration integration, a new error has appeared in the initial generation of roadmaps for new users. | Plan requirements for the next sprint, focusing only on those that are relevant and consistent with the project’s development and the time available. |
 | Leidy Roldán | The completion of the assigned requirements RF-03 and RF-13 was achieved. Additionally, the pitch was successfully delivered during the review | I faced difficulties with the profile template, as I was not very clear about what information it should include or how to structure it | Plan the requirements to be developed for this final sprint and determine which ones cannot be completed or are not as relevant |
+| Juan Díaz    |  |  |  |
+
+### Note: 
+
+
+# Weekly 13 - 1 May 2026
+
+|   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------------|-----------------------------|-----------------------|-----------------------|
+| Juan Escobar |  |  |  |
+| Leidy Roldán |  |  |  |
 | Juan Díaz    |  |  |  |
