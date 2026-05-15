@@ -143,3 +143,19 @@ We held a meeting with the managers where we presented our progress, and they me
 | Juan Escobar |  |  |  |
 | Leidy Roldán |  |  |  |
 | Juan Díaz    |  |  |  |
+
+# Weekly 14 - 8 May 2026
+
+|   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------------|-----------------------------|-----------------------|-----------------------|
+| Juan Escobar |  |  |  |
+| Leidy Roldán |  |  |  |
+| Juan Díaz    |  |  |  |
+
+# Weekly 15 - 15 May 2026
+
+|   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
+|--------------|-----------------------------|-----------------------|-----------------------|
+| Juan Escobar |  |  |  |
+| Leidy Roldán |  |  |  |
+| Juan Díaz    |  |  |  |
