@@ -325,3 +325,51 @@ Bootstrap 5 components for navigation and responsive layout, clean cards to disp
 </details>
 
 <!-- ------------------------------------------ -->
+
+<!-- AQUÍ INICIA EL CONTENEDOR DEL ENTREGABLE 4 -->
+
+<details>
+
+<summary><strong>Deliverable 4 - PMV + Documentation</strong></summary>
+
+# Deliverable 4 PMV + Documentation
+## 1. Project requirements
+
+| Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
+|------------------------|-------------------------|----------------------|---------|
+|                        |                         |                      |         |
+|                        |                         |                      |         |
+|                        |                         |                      |         |
+|                        |                         |                      |         |
+|                        |                         |                      |         |
+|                        |                         |                      |         |
+|                        |                         |                      |         |
+|                        |                         |                      |         |
+
+## 2. System design
+
+### 2.1. Deployment View
+
+
+### 2.2. Implementation View
+
+
+### 2.3. Data Model
+
+
+## 3. Usability analysis
+
+| Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
+|-----------------------|-----------------------------|----------------------------------------|
+|                       |                             |                                        |
+|                       |                             |                                        |
+|                       |                             |                                        |
+|                       |                             |                                        |
+|                       |                             |                                        |
+|                       |                             |                                        |
+|                       |                             |                                        |
+|                       |                             |                                        |
+
+## 4. Video
+
+### Link: 
