@@ -141,7 +141,7 @@ We held a meeting with the managers where we presented our progress, and they me
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
 | Juan Escobar | Adjustments were made to the deployment and component diagrams. In addition, some requirements labeled “Could” were removed, as they were not considered relevant to develop for this latest sprint. | The Data Model diagram appears to need a restructuring to display the model information more clearly. The downside is that these changes require a greater amount of effort compared to the other diagrams. | I started with my functional requirements, deciding that the links would only redirect to the university’s official website and to the language requirements for courses that have them. |
-| Leidy Roldán |  |  |  |
+| Leidy Roldán | The requirements to be developed during this sprint were assigned. With the professor’s guidance, the requirements selected for development were defined, and the component diagram was updated and completed accordingly. | Since this was the final sprint, it was not completely clear which requirements were the most relevant for the project, and due to time constraints, it was also uncertain which features were the most convenient to develop. | The assigned requirements will begin to be developed, and the corresponding functions will be implemented according to how they were defined in the component diagram. |
 | Juan Díaz    |  |  |  |
 
 # Weekly 14 - 8 May 2026
@@ -149,7 +149,7 @@ We held a meeting with the managers where we presented our progress, and they me
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
 | Juan Escobar | Both requirements have been met: Displaying the preparatory programs and language requirements, consistent with the previous plan. The preparatory courses section now appears in the side menu, and depending on the school of your interest, you will be redirected to its preparatory courses; furthermore, the language requirement can now be specified in the Profile section and is displayed in a format similar to the prerequisites for the two courses that require it, and there is also an additional message in the instructions table alerting users that B1 is required to graduate. | Nothing to mention. Perhaps we should add a message explaining to the user why the English proficiency message appears and how they can remove it (by changing the setting in their profile). | I'm going to practice the pitch and run several tests to ensure that the final version of the system for Sprint 4 fully incorporates all the requirements defined in this project. |
-| Leidy Roldán |  |  |  |
+| Leidy Roldán | Knowledge about deployment on AWS was acquired through the class workshop, and the first deployment instance of the project was completed. Research on implementing AI for the recommendation system is still ongoing. | There was not much previous knowledge about AWS deployment, which initially made the process more difficult to understand, but the deployment was successfully completed. | Further research will continue on implementing AI for the recommendation system, and the component diagrams will be finalized and updated according to the Sprint 4 requirements. |
 | Juan Díaz    |  |  |  |
 
 # Weekly 15 - 15 May 2026
@@ -157,5 +157,5 @@ We held a meeting with the managers where we presented our progress, and they me
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
 | Juan Escobar |  |  |  |
-| Leidy Roldán |  |  |  |
+| Leidy Roldán | The requirement to display the price of each specialization was developed, and work on the Sprint 4 delivery continued. | In order for the prices to appear with decimals, a currency file had to be created to maintain the correct format. | The Sprint 4 delivery will be finalized, and some details will be improved for the review, including the AI implementation for recommendations. |
 | Juan Díaz    |  |  |  |
