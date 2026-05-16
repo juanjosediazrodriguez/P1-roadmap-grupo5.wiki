@@ -256,7 +256,7 @@ Finally, in the preferences section, students can select their interests and tec
 - The remaining FRs for Sprint 3 were added.
 - The auth component was removed.
 
-### 1.2 Data Model
+### 1.3 Data Model
 
 <img width="1351" height="699" alt="DB drawio (1)" src="https://github.com/user-attachments/assets/85dc0672-b9be-45a9-9c5c-006280775822" /><br>
 
@@ -368,12 +368,21 @@ Bootstrap 5 components for navigation and responsive layout, clean cards to disp
 
 ### 2.1. Deployment View
 
+<img width="1200" height="569" alt="DiagramaDespliegueV3 drawio" src="https://github.com/user-attachments/assets/8fab6387-452c-48d9-96a6-fdc370c5a294" />
+
+####**What's New:**
 
 ### 2.2. Implementation View
 
+<img width="1200" height="569" alt="ComponentDiagram drawio" src="https://github.com/user-attachments/assets/12dc994c-09e0-4bb3-856e-6c888e3c3fcf" />
+
+####**What's New:**
 
 ### 2.3. Data Model
 
+<img width="1200" height="569" alt="datamodel drawio" src="https://github.com/user-attachments/assets/9bb4ae0a-ec9c-40ce-9bd7-552a4448db88" />
+
+####**What's New:**
 
 ## 3. Usability analysis
 
