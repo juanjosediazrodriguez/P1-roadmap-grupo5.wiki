@@ -370,19 +370,31 @@ Bootstrap 5 components for navigation and responsive layout, clean cards to disp
 
 <img width="1200" height="569" alt="DiagramaDespliegueV3 drawio" src="https://github.com/user-attachments/assets/8fab6387-452c-48d9-96a6-fdc370c5a294" />
 
-####**What's New:**
+#### **What's New:**
+
+- New platform hosting the project: AWS Server
+- Added dependency on the OpenAI server
+- Added programming language used: JavaScript
+- Added library used: OpenAI
 
 ### 2.2. Implementation View
 
 <img width="1200" height="569" alt="ComponentDiagram drawio" src="https://github.com/user-attachments/assets/12dc994c-09e0-4bb3-856e-6c888e3c3fcf" />
 
-####**What's New:**
+#### **What's New:**
+
+- The size of the roadmap component has been increased
+- Sprint 4 requirements have been added
 
 ### 2.3. Data Model
 
 <img width="1200" height="569" alt="datamodel drawio" src="https://github.com/user-attachments/assets/9bb4ae0a-ec9c-40ce-9bd7-552a4448db88" />
 
-####**What's New:**
+#### **What's New:**
+
+- An updated version of the original model, with clearer definitions of cardinalities and the `User` table from Django.
+- A more accurate representation of the existing intermediate tables
+- The tables are divided into their components based on their colors: Green->accounts; Orange->roadmap; Blue->Django
 
 ## 3. Usability analysis
 
