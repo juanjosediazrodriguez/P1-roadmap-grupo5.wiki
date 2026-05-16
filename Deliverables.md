@@ -337,14 +337,32 @@ Bootstrap 5 components for navigation and responsive layout, clean cards to disp
 
 | Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
 |------------------------|-------------------------|----------------------|---------|
-|                        |                         |                      |         |
-|                        |                         |                      |         |
-|                        |                         |                      |         |
-|                        |                         |                      |         |
-|                        |                         |                      |         |
-|                        |                         |                      |         |
-|                        |                         |                      |         |
-|                        |                         |                      |         |
+|#RF5 - Search general information | IF the user consults general information, THEN THE SYSTEM MUST allow searching of the information for greater clarity. |Yes|1|
+|#RF9 - Display course credits|IF the user consults a course, THEN THE SYSTEM MUST display the course credits.|Yes|1|
+|#RF10 - Display total credits per semester| IF the user views an academic semester, THEN THE SYSTEM MUST display the total number of credits per semester in numeric form.|Yes|1|
+|#RF17 - Display course description | IF the user selects a course, THEN THE SYSTEM MUST display the course description to provide prior knowledge of the course. |Yes|1|
+|#RF1 - View specializations, career paths, and focus areas|IF the user accesses the academic module, THEN THE SYSTEM MUST display the specializations, professional pathways, and areas of focus in a simple manner |Yes|1|
+|#RF7 - Select career preferences|IF the user defines their professional goals, THEN THE SYSTEM MUST allow the selection of career preferences based on what has already been completed or reviewed|Yes|2|
+|#RF11 - Suggest focus areas based on student preferences|IF the user enters their preferences, THEN THE SYSTEM MUST suggest areas of focus based on those preferences|Yes|2|
+|#RF12 - Enter student preferences|IF the user configures their profile, THEN THE SYSTEM MUST allow the student to enter their preferences for greater personalization|Yes|2|
+|#RF6 - Display a course roadmap by semester|#RF6 - Display a course roadmap by semester|Yes|2|
+|#RF15 - Validate that the course sequence meets the requirements (pre-requirements and co-requirements)|WHEN the system generates the academic plan, THE SYSTEM MUST validate that the course sequence complies with the academic requirements to allow enrollment in the different courses.|Yes|2|
+|#RF28 - Generate an academic roadmap automatically|IF the user enters their career preferences and current semester, THEN THE SYSTEM MUST generate an academic roadmap by semester, considering prerequisites, credits, and graduation requirements|Yes|2|
+|#RF3 - List suggested courses|IF the user reviews their academic plan, THEN THE SYSTEM SHOULD list suggested courses in an ordered and chronological manner|Yes|3|
+|#RF13 - Enter the student’s current semester|IF the user creates their academic profile, THEN THE SYSTEM SHOULD allow the student to enter their current semester to validate the academic process|Yes|3|
+|#RF22 - Edit career preferences|IF the user wants to modify their profile, THEN THE SYSTEM SHOULD allow the user to edit career preferences to improve profile personalization|Yes|3|
+|#RF23 - Delete career preferences|IF the user decides to delete information, THEN THE SYSTEM SHOULD allow the user to delete career preferences to improve profile personalization|Yes|3|
+|#RF26 - Edit the student’s current semester|IF the user progresses academically, THEN THE SYSTEM MUST allow the student to edit their current semester to ensure the information aligns with the profile|Yes|3|
+|#RF25 - Delete student interests|IF the user manages their profile, THEN THE SYSTEM MUST allow the user to delete the student’s interests to improve profile personalization|Yes|3|
+|#RF24 - Edit student interests|IF the user updates their profile, THEN THE SYSTEM MUST allow the student to edit their interests to enhance profile personalization|Yes|3|
+|#RF8 - Application login|BEFORE the user accesses personalized functionalities, THE SYSTEM MUST allow login to the application|Yes|3|
+|#RF20 - Display specialization costs|IF the user consults a specialization, THEN THE SYSTEM COULD display the cost of the specialization in Colombian currency|Yes|4|
+|#RF16 - Display language requirement for each course|IF the user consults a course, THEN THE SYSTEM COULD display the course language requirement for validation purposes|Yes|4|
+|#RF14 - Export the degree curriculum (study plan)|IF the user completes their academic planning, THEN THE SYSTEM COULD allow exporting the study plan in PDF format for easier viewing|Yes|4|
+|#RF4 - Display research groups (seedbeds)|IF the user explores academic options, THEN THE SYSTEM COULD display research groups (seedbeds) according to the user’s area of preference|Yes|4|
+|#RF27 - Display exchange program options|IF the user explores academic opportunities, THEN THE SYSTEM COULD display exchange program options|No|4|
+|#RF21 - Display career news and updates|WHILE the user navigates the platform, THE SYSTEM COULD display career news and updates clearly and comprehensively|No|4|
+|#RF19 - Recommend companies based on career preferences|IF the user defines career preferences, THEN THE SYSTEM COULD recommend companies related to those preferences|No|4|
 
 ## 2. System design
 
