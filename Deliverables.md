@@ -379,14 +379,14 @@ Bootstrap 5 components for navigation and responsive layout, clean cards to disp
 
 | Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
 |-----------------------|-----------------------------|----------------------------------------|
-|                       |                             |                                        |
-|                       |                             |                                        |
-|                       |                             |                                        |
-|                       |                             |                                        |
-|                       |                             |                                        |
-|                       |                             |                                        |
-|                       |                             |                                        |
-|                       |                             |                                        |
+| It would be helpful to have a user guide to better understand how to use each menu option. | Implement a small guide within the academic map. | No |
+| When creating a password, it says that 8 characters are allowed, but 8 numbers are not accepted. | Improve the instructions for completing the field. | No |
+| It would be useful if course prerequisites were highlighted when moving courses between semesters. | When moving a course that has prerequisites, highlight it in orange for better student visibility. | Yes |
+| It would be good if the cost of specializations appeared. | Add a section showing the total cost of the specializations. | Yes |
+| Being able to modify semester courses to customize the curriculum would be useful. | Make the roadmap interactive for better student personalization. | Yes |
+| It would be helpful to receive recommendations for courses to select, since there are many options available. | Provide recommendations for professional pathways, focus areas, and specializations according to the selected preferences. | Yes |
+| It would be useful if eligible cards could be moved between semesters without selecting an option first. | Allow cards to be moved between semesters without the need to choose an option beforehand. | No |
+| It would be good if the system explained when or on what the university’s bilingualism policy depends. | Add information about language prerequisites required for certain courses and graduation requirements. | Yes |
 
 ## 4. Video
 
