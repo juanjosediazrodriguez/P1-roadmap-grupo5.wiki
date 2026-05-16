@@ -140,7 +140,7 @@ We held a meeting with the managers where we presented our progress, and they me
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
-| Juan Escobar |  |  |  |
+| Juan Escobar | Adjustments were made to the deployment and component diagrams. In addition, some requirements labeled “Could” were removed, as they were not considered relevant to develop for this latest sprint. | The Data Model diagram appears to need a restructuring to display the model information more clearly. The downside is that these changes require a greater amount of effort compared to the other diagrams. | I started with my functional requirements, deciding that the links would only redirect to the university’s official website and to the language requirements for courses that have them. |
 | Leidy Roldán |  |  |  |
 | Juan Díaz    |  |  |  |
 
@@ -148,7 +148,7 @@ We held a meeting with the managers where we presented our progress, and they me
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
-| Juan Escobar |  |  |  |
+| Juan Escobar | Both requirements have been met: Displaying the preparatory programs and language requirements, consistent with the previous plan. The preparatory courses section now appears in the side menu, and depending on the school of your interest, you will be redirected to its preparatory courses; furthermore, the language requirement can now be specified in the Profile section and is displayed in a format similar to the prerequisites for the two courses that require it, and there is also an additional message in the instructions table alerting users that B1 is required to graduate. | Nothing to mention. Perhaps we should add a message explaining to the user why the English proficiency message appears and how they can remove it (by changing the setting in their profile). | I'm going to practice the pitch and run several tests to ensure that the final version of the system for Sprint 4 fully incorporates all the requirements defined in this project. |
 | Leidy Roldán |  |  |  |
 | Juan Díaz    |  |  |  |
 
