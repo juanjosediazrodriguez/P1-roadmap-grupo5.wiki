@@ -375,9 +375,9 @@ Bootstrap 5 components for navigation and responsive layout, clean cards to disp
 #### **What's New:**
 
 - New platform hosting the project: AWS Server
-- Added dependency on the OpenAI server
+- Added dependency on the Google - gemini
 - Added programming language used: JavaScript
-- Added library used: OpenAI
+- Added library used: Google - genai
 
 ### 2.2. Implementation View
 
