@@ -368,9 +368,7 @@ Bootstrap 5 components for navigation and responsive layout, clean cards to disp
 
 ### 2.1. Deployment View
 
-<img width="1382" height="541" alt="DiagramaDespliegueV3 drawio (2)" src="https://github.com/user-attachments/assets/9e4272dc-7303-402a-99a5-e1978c4ed906" />
-
-
+<img width="1382" height="541" alt="roadmap_deploy drawio (1)" src="https://github.com/user-attachments/assets/9e22c3cc-ba07-426e-b222-a3188f568796" />
 
 #### **What's New:**
 
@@ -381,7 +379,7 @@ Bootstrap 5 components for navigation and responsive layout, clean cards to disp
 
 ### 2.2. Implementation View
 
-<img width="1200" height="569" alt="ComponentDiagram drawio" src="https://github.com/user-attachments/assets/12dc994c-09e0-4bb3-856e-6c888e3c3fcf" />
+<img width="1200" height="569" alt="roadmap_components drawio (1)" src="https://github.com/user-attachments/assets/a3f4e5f2-23d0-4c04-ba9a-9ef77d091d2a" />
 
 #### **What's New:**
 
