@@ -156,6 +156,6 @@ We held a meeting with the managers where we presented our progress, and they me
 
 |   Member     | 1. Work completed last week | 2. Issues / blockers? | 3. Plan for this week |
 |--------------|-----------------------------|-----------------------|-----------------------|
-| Juan Escobar |  |  |  |
+| Juan Escobar | I focused on making the necessary corrections and additions to the deployment diagrams, components, and data model. | The data model diagram required a fairly significant restructuring to ensure that the relationships and fields in each model matched those defined in the project code, as well as to visually distinguish the tables’ components using different colors. | Finish preparing the pitch and the demonstration of the most important features for the demo. Also, make any necessary fixes for the final version of Sprint 4.  |
 | Leidy Roldán | The requirement to display the price of each specialization was developed, and work on the Sprint 4 delivery continued. | In order for the prices to appear with decimals, a currency file had to be created to maintain the correct format. | The Sprint 4 delivery will be finalized, and some details will be improved for the review, including the AI implementation for recommendations. |
 | Juan Díaz    |  |  |  |
