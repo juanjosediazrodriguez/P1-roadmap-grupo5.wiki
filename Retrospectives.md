@@ -56,3 +56,21 @@
 - We should stop over-perfecting the visualization and organization of the code structure, since this is an MVP and it already meets its purpose.
 - We should stop postponing functional requirements that are necessary for the final MVP.
 - We should stop over-refining the user experience at the expense of delaying other requirements needed for the project development.
+
+# Retrospective — Deliverable 4 (D4)
+
+## Continue (good practices)
+
+- We should continue working well as a team, supporting each other’s ideas to promote continuous improvement in the development process.
+- We should continue thinking about who our project is for and the accessibility it provides to users.
+- We should continue learning new tools in order to improve the development process even further.
+
+## Start (improvements)
+
+- We need to improve the login process so that access to the roadmap is not limited only to students, since users may also want to view the general curriculum.
+- We need to be prepared for unexpected situations when presenting the project, since last-minute issues can happen and must be resolved quickly.
+
+## Stop (bottlenecks)
+
+- We should stop overloading a single component in the development architecture.
+- We should stop postponing the review of relationships in the data diagrams.
